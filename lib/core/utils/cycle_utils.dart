@@ -453,10 +453,8 @@ class CycleUtils {
   /// görünmez kılıyordu — oysa kullanıcının uygulamaya en çok ihtiyaç
   /// duyduğu an tam orası.
   ///
-  /// Üst sınır bir döngü boyu: gecikme döngü uzunluğuna ulaştıysa bir
-  /// sonraki tahmini tarih de geçmiş demektir ve uygulama "çok geç kaldı"
-  /// ile "kullanıcı uzun süredir kayıt girmiyor"u birbirinden ayıramaz.
-  /// O noktada 0 dönüp normal tahmin diline geri dönmek dürüst olan.
+  /// Yeni bir regl kaydı girilene dek gecikme gün sayısını sürdürür;
+  /// takvim ve bildirimler buna göre gecikme durumunu göstermeye devam eder.
   static int periodDelayDays(
     DateTime lastPeriodStart,
     int cycleLength, {

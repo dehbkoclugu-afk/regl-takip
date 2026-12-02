@@ -120,8 +120,9 @@ List<DateTime> ovulationMarkersForRange({
   final lastDay = day(rangeEnd);
   final markers = <DateTime>[];
   for (var index = 0; index < starts.length; index++) {
-    final predicted = starts[index].add(
-      Duration(days: CycleUtils.ovulationDayNumber(cycleLength) - 1),
+    final predicted = addDays(
+      starts[index],
+      CycleUtils.ovulationDayNumber(cycleLength) - 1,
     );
     final marker = index == starts.length - 1 && confirmedLatest != null
         ? day(confirmedLatest)

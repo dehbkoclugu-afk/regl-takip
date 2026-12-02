@@ -65,6 +65,7 @@ class PremiumService {
     PurchaseFlowState.verifying,
   ].contains(purchaseState.value);
   Future<void> _purchaseQueue = Future.value();
+  Timer? _launchTimeout;
 
   /// Deneme başlangıcını okur; hiç yoksa şimdi başlatır ve kalıcılaştırır.
   static Future<DateTime> ensureTrialStart() async {
@@ -135,6 +136,8 @@ class PremiumService {
   Future<void> _handlePurchases(List<PurchaseDetails> purchases) async {
     for (final purchase in purchases) {
       if (!_productIds.contains(purchase.productID)) continue;
+      _launchTimeout?.cancel();
+      _launchTimeout = null;
       if (purchase.status == PurchaseStatus.pending) {
         purchaseState.value = PurchaseFlowState.pending;
         continue;
@@ -187,9 +190,22 @@ class PremiumService {
       final started = await InAppPurchase.instance.buyNonConsumable(
         purchaseParam: PurchaseParam(productDetails: details),
       );
-      if (!started) purchaseState.value = PurchaseFlowState.error;
+      if (!started) {
+        _launchTimeout?.cancel();
+        _launchTimeout = null;
+        purchaseState.value = PurchaseFlowState.error;
+      } else {
+        _launchTimeout?.cancel();
+        _launchTimeout = Timer(const Duration(seconds: 25), () {
+          if (purchaseState.value == PurchaseFlowState.launching) {
+            purchaseState.value = PurchaseFlowState.idle;
+          }
+        });
+      }
       return started;
     } catch (_) {
+      _launchTimeout?.cancel();
+      _launchTimeout = null;
       purchaseState.value = PurchaseFlowState.error;
       return false;
     }
@@ -229,6 +245,8 @@ class PremiumService {
   }
 
   void dispose() {
+    _launchTimeout?.cancel();
+    _launchTimeout = null;
     _subscription?.cancel();
     productsRevision.dispose();
   }

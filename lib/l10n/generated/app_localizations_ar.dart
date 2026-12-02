@@ -1498,13 +1498,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get paywallFeatureInsights => 'الرؤى الشخصية وإخطارات تلميح المرحلة';
 
   @override
-  String get paywallFeatureExport => 'تصدير PDF / CSV';
-
-  @override
   String get paywallFeatureHealth => 'مزامنة الصحة الاتصال';
-
-  @override
-  String get paywallFeatureDisguise => 'وضع التنكر مع شرك الملاحظات';
 
   @override
   String get paywallFeatureNoAds => 'تجربة خالية من الإعلانات';
@@ -2311,10 +2305,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'لا يمكن قراءة البيانات الخاصة بك';
-
-  @override
-  String get dataResetBody =>
-      'لا يمكن فك تشفير بيانات التطبيق على هذا الجهاز. يحدث هذا عادةً بعد تبديل الهواتف أو استعادة نسخة احتياطية للنظام: يتم تشفير البيانات بمفتاح خاص بالجهاز لا يمكن نقله إلى جهاز جديد. بدأ التطبيق جديدًا.\n\nلنقل بياناتك بين الأجهزة، قم بتصدير نسخة احتياطية من JSON بانتظام عبر الإعدادات > النسخ الاحتياطي للبيانات.';
 
   @override
   String get pinSet => 'تم تعيين رقم التعريف الشخصي بنجاح';

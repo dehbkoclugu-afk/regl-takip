@@ -137,6 +137,13 @@ final userProfileProvider =
 
 class UserProfileNotifier extends StateNotifier<UserProfile?> {
   final HiveService _hiveService;
+  Future<void> _writeQueue = Future.value();
+
+  Future<void> _serial(Future<void> Function() action) {
+    final next = _writeQueue.then((_) => action());
+    _writeQueue = next.catchError((Object _) {});
+    return next;
+  }
 
   UserProfileNotifier(this._hiveService) : super(null) {
     _load();
@@ -151,7 +158,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile?> {
     }
   }
 
-  Future<void> updateProfile(UserProfile profile) async {
+  Future<void> updateProfile(UserProfile profile) => _serial(() async {
     final firstSetup =
         state?.onboardingCompleted != true && profile.onboardingCompleted;
     await _hiveService.saveUserProfile(profile);
@@ -171,12 +178,12 @@ class UserProfileNotifier extends StateNotifier<UserProfile?> {
       debugPrint('[NOTIF] rescheduleAll failed: $e');
     }
     await WidgetService.update(profile, _hiveService.getAllPeriodRecords());
-  }
+  });
 
   Future<void> updateProfileAndPeriods(
     UserProfile profile,
     List<PeriodRecord> records,
-  ) async {
+  ) => _serial(() async {
     await _hiveService.replaceProfileAndPeriods(profile, records);
     state = profile;
     try {
@@ -190,7 +197,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile?> {
       debugPrint('[NOTIF] rescheduleAll failed: $e');
     }
     await WidgetService.update(profile, records);
-  }
+  });
 
   Future<void> saveProfile({
     String? name,
@@ -228,7 +235,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile?> {
     bool clearLastPeriodStart = false,
     int? pillActiveDays,
     int? pillBreakDays,
-  }) async {
+  }) => _serial(() async {
     final current = state ?? UserProfile();
     final updated = current.copyWith(
       pillActiveDays: pillActiveDays,
@@ -316,7 +323,7 @@ class UserProfileNotifier extends StateNotifier<UserProfile?> {
     }
 
     await WidgetService.update(updated, _hiveService.getAllPeriodRecords());
-  }
+  });
 
   /// Profildeki "son regl tarihi"ni kayıtlardan türetir: en yeni kaydın
   /// başlangıcı. Kayıt kalmadıysa tarih temizlenir.

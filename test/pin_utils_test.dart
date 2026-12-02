@@ -66,6 +66,24 @@ void main() {
       expect(written, isNull);
     });
 
+    test('boş veya bozuk kayıt düz metin sanılmaz, yükseltilmez', () async {
+      expect(PinUtils.isPlaintext(''), isFalse);
+      expect(PinUtils.isPlaintext('invalid'), isFalse);
+      expect(PinUtils.isPlaintext(r'pbkdf2$bad'), isFalse);
+      expect(PinUtils.isValidStoredFormat(''), isFalse);
+      expect(PinUtils.isValidStoredFormat('invalid'), isFalse);
+      expect(PinUtils.isValidStoredFormat('1234'), isTrue);
+      expect(PinUtils.isValidStoredFormat(PinUtils.hashPin('1234')), isTrue);
+      expect(
+        PinUtils.isValidStoredFormat(PinUtils.encodePin('1234', rounds: rounds)),
+        isTrue,
+      );
+
+      String? written;
+      expect(await upgradePlaintextPin('', (v) async => written = v), '');
+      expect(written, isNull);
+    });
+
     test('yükseltilen kayıt modern formatta doğrulanır', () {
       const pin = '4321';
       final legacy = PinUtils.hashPin(pin);

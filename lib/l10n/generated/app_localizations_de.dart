@@ -1477,13 +1477,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get paywallFeatureInsights => 'Persönliche Muster und Phasen-Tipps';
 
   @override
-  String get paywallFeatureExport => 'PDF- / CSV-Export';
-
-  @override
   String get paywallFeatureHealth => 'Health-Connect-Synchronisierung';
-
-  @override
-  String get paywallFeatureDisguise => 'Tarnmodus mit Notizen-App';
 
   @override
   String get paywallFeatureNoAds => 'Werbefrei';
@@ -2305,10 +2299,6 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Deine Daten konnten nicht gelesen werden';
-
-  @override
-  String get dataResetBody =>
-      'Die App-Daten konnten auf diesem Gerät nicht entschlüsselt werden. Das passiert meist nach einem Gerätewechsel oder einer Systemwiederherstellung: Die Daten sind mit einem gerätespezifischen Schlüssel verschlüsselt, der nicht mitwandern kann. Die App hat neu begonnen.\n\nUm Daten zwischen Geräten zu übertragen, exportiere regelmäßig eine JSON-Sicherung über Einstellungen > Sichern.';
 
   @override
   String get pinSet => 'PIN eingerichtet';

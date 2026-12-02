@@ -1476,13 +1476,7 @@ class AppLocalizationsHi extends AppLocalizations {
       'व्यक्तिगत अंतर्दृष्टि और चरण-टिप सूचनाएं';
 
   @override
-  String get paywallFeatureExport => 'पीडीएफ/सीएसवी निर्यात';
-
-  @override
   String get paywallFeatureHealth => 'हेल्थ कनेक्ट सिंक';
-
-  @override
-  String get paywallFeatureDisguise => 'नोट्स डिकॉय के साथ भेस मोड';
 
   @override
   String get paywallFeatureNoAds => 'विज्ञापन-मुक्त अनुभव';
@@ -2297,10 +2291,6 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'आपका डेटा पढ़ा नहीं जा सका';
-
-  @override
-  String get dataResetBody =>
-      'इस डिवाइस पर ऐप डेटा डिक्रिप्ट नहीं किया जा सका. यह आमतौर पर फोन स्विच करने या सिस्टम बैकअप बहाल करने के बाद होता है: डेटा को एक डिवाइस-विशिष्ट कुंजी के साथ एन्क्रिप्ट किया जाता है जो किसी नए डिवाइस पर नहीं जा सकता है। ऐप नए सिरे से शुरू हुआ है.\n\nअपने डेटा को डिवाइसों के बीच स्थानांतरित करने के लिए, सेटिंग्स > डेटा का बैकअप लें के माध्यम से नियमित रूप से JSON बैकअप निर्यात करें।';
 
   @override
   String get pinSet => 'पिन सफलतापूर्वक सेट हो गया';

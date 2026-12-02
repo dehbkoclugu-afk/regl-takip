@@ -20,6 +20,8 @@ class PinUtils {
   static const int iterations = 50000;
   static const int maxIterations = 500000;
   static const String _prefix = 'pbkdf2';
+  static final RegExp _plaintextPinPattern = RegExp(r'^\d{4,8}$');
+  static final RegExp _legacySha256Pattern = RegExp(r'^[0-9a-fA-F]{64}$');
 
   /// Eski (tuzsuz) format — yalnız geriye dönük doğrulama için.
   static String hashPin(String pin) =>
@@ -38,9 +40,16 @@ class PinUtils {
 
   static bool isModern(String stored) => stored.startsWith('$_prefix\$');
 
-  /// En eski sürümün düz metin kaydı: ne PBKDF2 ne 64 haneli SHA-256 hex.
+  static bool isLegacySha256(String stored) =>
+      _legacySha256Pattern.hasMatch(stored);
+
+  /// En eski sürümün düz metin kaydı: yalnızca gerçek sayısal PIN dizgeleri.
+  /// Boş veya bozuk kayıtlar düz metin sanılıp PBKDF2'ye dönüştürülmemeli.
   static bool isPlaintext(String stored) =>
-      !isModern(stored) && stored.length != 64;
+      _plaintextPinPattern.hasMatch(stored);
+
+  static bool isValidStoredFormat(String stored) =>
+      isModern(stored) || isLegacySha256(stored) || isPlaintext(stored);
 
   static bool verifyPin(String stored, String pin) {
     if (isModern(stored)) {

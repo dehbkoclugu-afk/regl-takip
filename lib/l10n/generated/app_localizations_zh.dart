@@ -1433,13 +1433,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get paywallFeatureInsights => '个人见解和阶段提示通知';
 
   @override
-  String get paywallFeatureExport => 'PDF/CSV 导出';
-
-  @override
   String get paywallFeatureHealth => 'Health Connect 同步';
-
-  @override
-  String get paywallFeatureDisguise => '使用 Notes 诱饵进行伪装模式';
 
   @override
   String get paywallFeatureNoAds => '无广告体验';
@@ -2225,10 +2219,6 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get dataResetTitle => '无法读取您的数据';
-
-  @override
-  String get dataResetBody =>
-      '无法在此设备上解密应用数据。这通常发生在更换手机或恢复系统备份后：数据使用设备特定密钥加密，无法移动到新设备。该应用程序已重新启动。\n\n要在设备之间移动数据，请通过“设置”>“备份数据”定期导出 JSON 备份。';
 
   @override
   String get pinSet => 'PIN 设置成功';

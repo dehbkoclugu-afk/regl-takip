@@ -1481,13 +1481,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Tendances personnelles et conseils par phase';
 
   @override
-  String get paywallFeatureExport => 'Export PDF / CSV';
-
-  @override
   String get paywallFeatureHealth => 'Synchronisation Health Connect';
-
-  @override
-  String get paywallFeatureDisguise => 'Mode camouflage avec l\'app Notes';
 
   @override
   String get paywallFeatureNoAds => 'Sans publicité';
@@ -2306,10 +2300,6 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Impossible de lire vos données';
-
-  @override
-  String get dataResetBody =>
-      'Les données de l\'application n\'ont pas pu être déchiffrées sur cet appareil. Cela arrive souvent après un changement de téléphone ou une restauration système : les données sont chiffrées avec une clé propre à l\'appareil, qui ne peut pas être transférée. L\'application repart de zéro.\n\nPour transférer vos données entre appareils, exportez régulièrement une sauvegarde JSON via Réglages > Sauvegarder.';
 
   @override
   String get pinSet => 'Code PIN défini';
