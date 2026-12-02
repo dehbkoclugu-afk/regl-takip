@@ -1,486 +1,364 @@
-# Play Store Listing Metinleri — 6 Dil
+# Google Play & App Store — 10-Language ASO Metadata (v1.1.3+10)
 
-Uygulamanın desteklediği altı dilin her biri için mağaza metni. Play Console'da
-her dil ayrı bir "store listing" olarak girilir (Grow → Store presence → Main
-store listing → Manage translations).
+- **Package ID:** `com.regl.regl_takip`
+- **Website / Privacy Policy:** `https://dehbkoclugu-afk.github.io/regl-takip/`
+- **Support Email:** `dehbkoclugu@gmail.com`
+- **Recommended Category:** `Health & Fitness`
+- **Recommended Tags (max 5):** `Period tracker`, `Menstrual calendar`, `Ovulation tracker`, `Fertility tracker`, `Health & fitness`
 
-**Karakter sınırları:** uygulama adı 30, kısa açıklama 80, tam açıklama 4000.
-Aşağıdaki metinler sınırların içinde; başlıkların yanında karakter sayısı var.
-
-**Metinlerdeki her iddia koddan doğrulandı.** Yazmadıklarım da bilinçli:
-uygulama bir doğum kontrol yöntemi değil ve öyle ima eden hiçbir cümle yok
-(Play sağlık politikası bu iddiaya sıkı bakıyor). "Kesin tahmin" gibi kesinlik
-sözü de verilmiyor — tahminler kayıt geldikçe düzelen istatistik tahminleri.
+> All titles (<=30 chars), short descriptions (<=80 chars), full descriptions (<=4000 chars), and release notes (<=500 chars) are validated and include non-contraceptive disclaimers.
 
 ---
 
-## Türkçe (tr-TR)
+## `en-US` (Cycle & Period Tracker)
 
-**Uygulama adı** (25)
+- **Title (22/30):** `Period & Cycle Tracker`
+- **Short Description (75/80):** `Private period calendar, ovulation & fertility tracker with encrypted lock.`
 
+### Full Description
+```text
+Period & Cycle Tracker helps you understand your menstrual cycle, fertile window, ovulation days, PMS symptoms, and basal body temperature (BBT) in one calm, completely private app.
+
+Why keep your intimate health data on external servers? Cycle & Period Tracker stores everything locally in encrypted storage on your device — no account required and zero cloud tracking.
+
+KEY FEATURES
+• Smart Cycle & Period Predictions: Automatic cycle length adaptation based on your logged history, with clear countdowns for your next period, fertile window, and ovulation.
+• Clear Visual Calendar & Year View: Spot menstrual days, predicted periods, fertile days, ovulation markers, and daily logs at a glance.
+• BBT, LH Test & Daily Wellness Logs: Track flow intensity, clots, 25+ symptoms, mood, BBT temperature charts, sleep, water intake, medications, and intimacy notes.
+• 4 Dedicated Tracking Modes: Period Tracking, Trying to Conceive (TTC with LH/fertility scoring), Birth Control Pill reminders, and Pregnancy mode.
+• Free Stealth Disguise Mode: Camouflage the app icon and launch into a working Notes screen to keep your tracker discreet; unlock cleanly with your PIN or biometrics.
+• Free Exports & Encrypted Backups: Export doctor-ready PDF summaries, CSV spreadsheets, or ICS calendar files anytime — zero paywall lock-in.
+• Home Screen Widget & Color-Blind Patterns: Quick glance status right on your home screen plus pattern overlays for accessibility.
+• 10 Languages Built In: Turkish, English, German, Spanish, French, Russian, Portuguese, Arabic, Hindi, and Simplified Chinese.
+
+TRY FREE FOR 30 DAYS
+Start with a full 30-day trial of every advanced chart and daily wellness metric. Core period & calendar tracking, Disguise Mode, and data exports remain free.
+
+Medical & Contraception Disclaimer: Predictions and cycle insights are for informational and personal wellness tracking only. They do not constitute medical advice and must NOT be used to prevent or avoid pregnancy (not a contraceptive method). Consult a healthcare professional for medical concerns.
 ```
-Regl Takip — Adet Takvimi
-```
 
-**Kısa açıklama** (74)
-
-```
-Adet takvimi, tahmin ve belirti takibi. Verilerin cihazında şifreli kalır.
-```
-
-**Tam açıklama**
-
-```
-Bir sonraki reglinin ne zaman geleceğini bir bakışta gör. Regl Takip döngünü
-kaydeder, kayıtlarından öğrenir ve tahminlerini sen kullandıkça düzeltir.
-
-NE ZAMAN? SORUSUNA CEVAP
-• Ana ekrandaki en büyük yazı sorunun cevabı: bugün, yarın ya da kaç gün sonra
-• Döngü halkası hangi fazda olduğunu gösterir — regl, foliküler, ovülasyon, luteal
-• Regl geciktiğinde bunu söyler; geçmiş bir tarihe geri saymaz
-• Takvimde geçmiş döngülerin, tahminler ve verimli pencere birlikte görünür
-• Yıl görünümüyle on iki ayı tek ekranda karşılaştır
-
-NE İSTERSEN KAYDET
-• Akış yoğunluğu, renk, pıhtı, ped değişimi
-• Belirtiler ve şiddeti, ruh hâli, notlar
-• Bazal vücut sıcaklığı — ovülasyonu ölçümden teyit eder
-• Kilo, su, uyku, ilaç, cinsel aktivite
-• En sık girdiğin belirtiler listenin başına gelir
-
-SENİN VERİNDEN ÇIKAN İSTATİSTİK
-• Döngü geçmişi, belirti sıklığı, ruh hâli dağılımı, sıcaklık ve kilo eğilimi
-• Kendi kayıtlarından çıkan kişisel içgörüler
-• Doktora götürmek için PDF özet; CSV ve takvim (.ics) dışa aktarma
-
-DÖRT MOD
-• Regl takibi
-• Gebelik
-• Hap (21+7 düzeni; ara ne zaman başlıyor, yeni paket ne zaman)
-• Bebek planı (verimli pencere ve testin anlam kazandığı ilk gün)
-
-HATIRLATMALAR
-• Regl yaklaşırken, ovülasyon gününde ve tahmin tarihi geçtiğinde
-• İlaç ve su hatırlatmaları, kendi saatlerinle
-• Bildirimin üstünden doğrudan kaydet
-• Sessiz bildirim tercihi
-
-GİZLİLİK CİDDİYE ALINDI
-• Hesap yok, kayıt yok — veriler cihazında kalır ve şifrelenir
-• PIN ve parmak izi kilidi; uygulama geçiş ekranında içerik gizlenir
-• Kılık modu: uygulama adı ve ikonu sıradan bir not defterine döner
-• Yedeği parolayla şifreleyebilirsin (Argon2id + AES-256-GCM)
-• Health Connect bağlantısı isteğe bağlı — istemezsen hiç açılmaz
-• İnternetsiz çalışır
-
-ERİŞİLEBİLİRLİK
-• Altı dil: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça
-• Renk körlüğü için desen modu — fazlar renkten başka bir kanalla da ayrılır
-• Büyük yazı ayarında düzen bozulmaz
-• Ana ekran widget'ı, iki boyutta
-
-ÜCRETSİZ VE PREMIUM
-Kurulumdan sonra 30 gün her şey açık. Sonrasında regl takibi ücretsiz kalır
-(reklamlı); günlük takip, istatistikler ve kılık modu Premium ile devam eder.
-
-Bu uygulama tıbbi tavsiye niteliğinde değildir ve bir doğum kontrol yöntemi
-değildir. Sağlık sorunlarınız için bir sağlık uzmanına danışın.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Disguise Mode & Stealth Icon (Notes disguise) are now 100% free
+• Free PDF doctor reports, CSV backups & ICS calendar export
+• Now available in 10 languages including Arabic, Hindi & Chinese
+• Stronger PIN hashing & smoother cycle statistics
 ```
 
 ---
 
-## English (en-US)
+## `tr-TR` (Döngü ve Regl Takibi)
 
-**App name** (25)
+- **Title (30/30):** `Döngü Takip: Regl & Yumurtlama`
+- **Short Description (71/80):** `Gizlilik odaklı, şifreli regl takvimi, yumurtlama ve semptom takipçisi.`
 
+### Full Description
+```text
+Döngü Takip; adet döngünüzü, doğurganlık pencerenizi, yumurtlama günlerinizi, PMS belirtilerinizi ve bazal vücut ısınızı (BBT) sade ve tamamen gizli bir arayüzle takip etmenizi sağlar.
+
+Neden en mahrem sağlık verileriniz bulut sunucularında tutulsun? Döngü Takip, tüm verilerinizi cihazınızda şifreli yerel depolamada saklar — hesap zorunluluğu ve üçüncü taraf takibi yoktur.
+
+ÖNE ÇIKAN ÖZELLİKLER
+• Akıllı Regl ve Yumurtlama Tahmini: Kayıtlı geçmişinize göre döngü süresini otomatik öğrenir; sonraki adet, doğurgan günler ve yumurtlama için net geri sayım sunar.
+• Anlaşılır Takvim ve Yıllık Görünüm: Regl günlerini, tahmini döngüleri, doğurganlık penceresini ve günlük notları tek ekranda görün.
+• Kapsamlı Günlük Kayıt: Akış yoğunluğu, 25+ fiziksel ve duygusal semptom, ruh hali, BBT ateşi, LH ovülasyon testi, su tüketimi, uyku ve ilaç hatırlatıcıları.
+• 4 Farklı Takip Modu: Regl Takibi, Hamile Kalmaya Çalışma (LH + doğurganlık skoru), Doğum Kontrol Hapı ve Gebelik Modu.
+• Ücretsiz Kılık Değiştirme Modu: Uygulama adını ve simgesini gizli Not Defteri'ne dönüştürün; PIN ve biyometrik kilitle tam gizlilik sağlayın.
+• Ücretsiz PDF, CSV ve ICS Dışa Aktarım: Doktorunuzla paylaşabileceğiniz PDF özetleri, CSV yedekleri ve takvim dosyalarını hiçbir kısıtlama olmadan dışa aktarın.
+• Ana Ekran Widget'ı ve Renk Körü Dostu Desenler: Uygulamayı açmadan durumunuzu görün.
+• 10 Dil Desteği: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça, Portekizce, Arapça, Hintçe ve Çince.
+
+30 GÜN ÜCRETSİZ DENEME
+Tüm gelişmiş grafik ve analizleri 30 gün ücretsiz deneyin. Temel regl ve takvim takibi, Kılık Değiştirme Modu ve veri dışa aktarma her zaman ücretsizdir.
+
+Tıbbi Uyarı ve Doğum Kontrolü Uyarısı: Uygulamadaki tahminler ve içerikler yalnızca kişisel takip ve bilgilendirme amaçlıdır. Tıbbi tavsiye yerine geçmez ve KESİNLİKLE doğum kontrol yöntemi (gebelikten korunma) olarak kullanılmamalıdır. Sağlık sorunlarınız için hekiminize danışın.
 ```
-Period Tracker & Calendar
-```
 
-**Short description** (77)
-
-```
-Period calendar, predictions and symptom tracking. Your data stays encrypted.
-```
-
-**Full description**
-
-```
-See when your next period is due at a glance. This tracker records your cycle,
-learns from your entries and sharpens its predictions the more you use it.
-
-ANSWERS THE "WHEN?" QUESTION
-• The largest text on the home screen is the answer: today, tomorrow or in N days
-• The cycle ring shows your phase — menstrual, follicular, ovulation, luteal
-• When a period is late it says so, instead of counting down to a past date
-• The calendar shows past cycles, predictions and the fertile window together
-• A year view compares twelve months on one screen
-
-LOG WHAT MATTERS TO YOU
-• Flow intensity, colour, clots, pad changes
-• Symptoms with severity, mood, notes
-• Basal body temperature — confirms ovulation from your own measurements
-• Weight, water, sleep, medication, sexual activity
-• The symptoms you log most often move to the top of the list
-
-STATISTICS FROM YOUR OWN DATA
-• Cycle history, symptom frequency, mood distribution, temperature and weight trends
-• Personal insights drawn from your records
-• A PDF summary for your doctor; CSV and calendar (.ics) export
-
-FOUR MODES
-• Period tracking
-• Pregnancy
-• Pill (21+7 pack: when the break starts, when the new pack is due)
-• Trying to conceive (fertile window and the first day a test can mean anything)
-
-REMINDERS
-• Before your period, on your ovulation day and when the predicted date passes
-• Medication and water reminders at your own times
-• Log straight from the notification
-• Discreet notification option
-
-PRIVACY TAKEN SERIOUSLY
-• No account, no sign-up — data stays on your device and is encrypted
-• PIN and fingerprint lock; contents hidden in the app switcher
-• Disguise mode: the app name and icon become an ordinary notes app
-• Password-protected encrypted backups (Argon2id + AES-256-GCM)
-• Health Connect is optional and off unless you turn it on
-• Works offline
-
-ACCESSIBILITY
-• Six languages: English, Turkish, German, Spanish, French, Russian
-• Colour-blind pattern mode — phases are distinguished by more than colour
-• Layout holds together at large text sizes
-• Home screen widget in two sizes
-
-FREE AND PREMIUM
-Everything is unlocked for 30 days after install. After that period tracking
-stays free (with ads); daily tracking, statistics and disguise mode continue
-with Premium.
-
-This app does not provide medical advice and is not a contraceptive method.
-Please consult a healthcare professional about health concerns.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Kılık Değiştirme (Gizli Not Defteri) ve simge gizleme artık tamamen ücretsiz
+• Doktor raporu PDF, CSV ve takvim ICS dışa aktarma ücretsiz
+• Arapça, Hintçe ve Çince dahil 10 dil desteği
+• Güçlendirilmiş PIN güvenliği ve geliştirilmiş döngü istatistikleri
 ```
 
 ---
 
-## Deutsch (de-DE)
+## `de-DE` (Zyklus & Periode)
 
-**App-Name** (27)
+- **Title (24/30):** `Zyklus & Periode Tracker`
+- **Short Description (74/80):** `Privater Periodenkalender, Eisprung & Fruchtbarkeit – lokal verschlüsselt.`
 
+### Full Description
+```text
+Zyklus & Periode Tracker hilft dir, deinen Menstruationszyklus, deine fruchtbaren Tage, den Eisprung, PMS-Symptome und deine Basaltemperatur (BBT) ruhig, präzise und absolut privat zu verfolgen.
+
+Deine Gesundheitsdaten gehören dir allein: Alle Einträge werden ausschließlich lokal und verschlüsselt auf deinem Gerät gespeichert – ganz ohne Konto und ohne Cloud-Tracking.
+
+HAUPTFUNKTIONEN
+• Intelligente Zyklusprognose: Passt sich automatisch an deine erfasste Zyklushistorie an – mit klarem Countdown bis zur nächsten Periode und zum Eisprung.
+• Übersichtlicher Kalender & Jahresansicht: Periode, fruchtbare Phase, Eisprung und tägliche Notizen sofort im Blick.
+• BBT, LH-Tests & Wohlfühl-Tagebuch: Erfasse Blutungsstärke, über 25 Symptome, Stimmung, Temperaturkurve, Schlaf, Wasseraufnahme und Medikamente.
+• 4 Tracking-Modi: Periodenverfolgung, Kinderwunsch (TTC mit LH/Fruchtbarkeitswert), Pillen-Erinnerung und Schwangerschaftsmodus.
+• Kostenloser Tarnmodus: Tarne App-Symbol und Startbildschirm als harmlose Notizen-App; geschützt durch PIN und Biometrie.
+• Kostenlose Exporte: Exportiere Arztberichte als PDF, Tabellen als CSV oder Kalenderdateien als ICS jederzeit ohne Paywall.
+• Startbildschirm-Widget & Muster für Barrierefreiheit.
+• 10 Sprachen: Deutsch, Englisch, Türkisch, Spanisch, Französisch, Russisch, Portugiesisch, Arabisch, Hindi und Chinesisch.
+
+Hinweis zu Medizin & Verhütung: Prognosen und Zyklusdaten dienen ausschließlich der persönlichen Information. Sie ersetzen keine ärztliche Beratung und dürfen NICHT zur Empfängnisverhütung verwendet werden.
 ```
-Perioden-Tracker & Kalender
-```
 
-**Kurzbeschreibung** (76)
-
-```
-Periodenkalender, Prognosen und Symptome. Deine Daten bleiben verschlüsselt.
-```
-
-**Vollständige Beschreibung**
-
-```
-Sieh auf einen Blick, wann deine nächste Periode ansteht. Die App zeichnet
-deinen Zyklus auf, lernt aus deinen Einträgen und verbessert ihre Prognosen,
-je öfter du sie nutzt.
-
-BEANTWORTET DIE FRAGE "WANN?"
-• Der größte Text auf dem Startbildschirm ist die Antwort: heute, morgen oder in N Tagen
-• Der Zyklusring zeigt deine Phase — Menstruation, Follikel, Eisprung, Luteal
-• Verspätet sich die Periode, sagt die App das, statt auf ein vergangenes Datum zu zählen
-• Der Kalender zeigt vergangene Zyklen, Prognosen und das fruchtbare Fenster zusammen
-• Die Jahresansicht vergleicht zwölf Monate auf einem Bildschirm
-
-ERFASSE, WAS DIR WICHTIG IST
-• Blutungsstärke, Farbe, Klumpen, Bindenwechsel
-• Symptome mit Intensität, Stimmung, Notizen
-• Basaltemperatur — bestätigt den Eisprung aus deinen eigenen Messungen
-• Gewicht, Wasser, Schlaf, Medikamente, sexuelle Aktivität
-• Häufig erfasste Symptome rücken nach oben
-
-STATISTIK AUS DEINEN EIGENEN DATEN
-• Zyklusverlauf, Symptomhäufigkeit, Stimmungsverteilung, Temperatur- und Gewichtstrends
-• Persönliche Erkenntnisse aus deinen Aufzeichnungen
-• PDF-Zusammenfassung für die Ärztin; CSV- und Kalender-Export (.ics)
-
-VIER MODI
-• Periodenverfolgung
-• Schwangerschaft
-• Pille (21+7: wann die Pause beginnt, wann die neue Packung fällig ist)
-• Kinderwunsch (fruchtbares Fenster und der erste sinnvolle Testtag)
-
-ERINNERUNGEN
-• Vor der Periode, am Eisprungtag und wenn das erwartete Datum vorbei ist
-• Medikamenten- und Wassererinnerungen zu deinen Zeiten
-• Direkt aus der Benachrichtigung erfassen
-• Diskrete Benachrichtigungen möglich
-
-DATENSCHUTZ ERNST GENOMMEN
-• Kein Konto, keine Anmeldung — Daten bleiben verschlüsselt auf dem Gerät
-• PIN- und Fingerabdrucksperre; Inhalte in der App-Übersicht verborgen
-• Tarnmodus: Name und Symbol werden zu einer gewöhnlichen Notiz-App
-• Passwortgeschützte, verschlüsselte Backups (Argon2id + AES-256-GCM)
-• Health Connect ist optional und bleibt aus, bis du es aktivierst
-• Funktioniert offline
-
-BARRIEREFREIHEIT
-• Sechs Sprachen: Deutsch, Englisch, Türkisch, Spanisch, Französisch, Russisch
-• Mustermodus für Farbenblindheit — Phasen unterscheiden sich nicht nur durch Farbe
-• Das Layout hält auch bei großer Schrift
-• Startbildschirm-Widget in zwei Größen
-
-KOSTENLOS UND PREMIUM
-Nach der Installation ist 30 Tage lang alles freigeschaltet. Danach bleibt die
-Periodenverfolgung kostenlos (mit Werbung); tägliches Tracking, Statistiken und
-Tarnmodus laufen mit Premium weiter.
-
-Diese App ist keine medizinische Beratung und keine Verhütungsmethode. Wende
-dich bei gesundheitlichen Fragen an medizinisches Fachpersonal.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Tarnmodus (Notizen-Icon & Tarnschirm) jetzt kostenlos
+• Kostenloser PDF-Arztbericht, CSV-Backup & ICS-Kalenderexport
+• Jetzt in 10 Sprachen verfügbar (inkl. Arabisch, Hindi & Chinesisch)
+• Verbesserte PIN-Sicherheit & präzisiere Zyklusstatistiken
 ```
 
 ---
 
-## Español (es-ES)
+## `es-ES` (Ciclo y Regla)
 
-**Nombre de la app** (27)
+- **Title (28/30):** `Calendario Menstrual y Ciclo`
+- **Short Description (77/80):** `Control menstrual, ovulación y fertilidad 100% privado y cifrado en tu móvil.`
 
+### Full Description
+```text
+Calendario Menstrual y Ciclo te permite seguir tu menstruación, ventana fértil, días de ovulación, síntomas premenstruales y temperatura basal (BBT) de forma sencilla y completamente privada.
+
+Tus datos íntimos nunca salen de tu teléfono: todo se guarda cifrado en tu dispositivo, sin cuentas obligatorias ni rastreo en la nube.
+
+FUNCIONES PRINCIPALES
+• Predicciones Inteligentes: Aprende de tu historial real para calcular tu próximo periodo, ventana fértil y ovulación.
+• Calendario Visual y Vista Anual: Periodo, días fértiles, ovulación y registros diarios organizados con claridad.
+• Diario Completo de Salud: Intensidad de flujo, más de 25 síntomas, estado de ánimo, BBT, tests de ovulación LH, sueño, agua y medicación.
+• 4 Modos de Seguimiento: Ciclo menstrual, Búsqueda de embarazo (TTC), Recordatorio de píldora y Embarazo.
+• Modo Disfraz Gratuito: Camufla el icono y abre una pantalla de Notas discretas, protegida por PIN y desbloqueo biométrico.
+• Exportación Gratuita: Genera informes PDF para tu ginecólogo, copias CSV y eventos ICS sin coste adicional.
+• Widget de inicio y patrones accesibles para daltonismo.
+• 10 idiomas integrados.
+
+Aviso médico y anticonceptivo: Las predicciones son solo informativas y para bienestar personal. No constituyen consejo médico y NO deben utilizarse como método anticonceptivo para evitar el embarazo.
 ```
-Regla: Calendario Menstrual
-```
 
-**Descripción breve** (79)
-
-```
-Calendario menstrual, predicciones y síntomas. Tus datos, cifrados en tu móvil.
-```
-
-**Descripción completa**
-
-```
-Mira de un vistazo cuándo llega tu próxima regla. La app registra tu ciclo,
-aprende de tus datos y afina sus predicciones cuanto más la usas.
-
-RESPONDE A LA PREGUNTA "¿CUÁNDO?"
-• El texto más grande de la pantalla es la respuesta: hoy, mañana o en N días
-• El anillo del ciclo muestra tu fase: menstrual, folicular, ovulación, lútea
-• Si la regla se retrasa te lo dice, en vez de contar hacia una fecha ya pasada
-• El calendario reúne ciclos pasados, predicciones y ventana fértil
-• La vista anual compara doce meses en una sola pantalla
-
-REGISTRA LO QUE TE IMPORTA
-• Intensidad del flujo, color, coágulos, cambios de compresa
-• Síntomas con intensidad, estado de ánimo, notas
-• Temperatura basal: confirma la ovulación con tus propias medidas
-• Peso, agua, sueño, medicación, actividad sexual
-• Los síntomas que más registras suben al principio de la lista
-
-ESTADÍSTICAS DE TUS PROPIOS DATOS
-• Historial de ciclos, frecuencia de síntomas, distribución del ánimo, tendencias de peso y temperatura
-• Ideas personales extraídas de tus registros
-• Resumen en PDF para tu médica; exportación CSV y calendario (.ics)
-
-CUATRO MODOS
-• Seguimiento de la regla
-• Embarazo
-• Píldora (21+7: cuándo empieza el descanso, cuándo toca la nueva caja)
-• Búsqueda de embarazo (ventana fértil y el primer día en que un test dice algo)
-
-RECORDATORIOS
-• Antes de la regla, el día de ovulación y cuando pasa la fecha prevista
-• Recordatorios de medicación y agua a tus horas
-• Registra desde la propia notificación
-• Opción de notificación discreta
-
-PRIVACIDAD EN SERIO
-• Sin cuenta ni registro: los datos se quedan cifrados en tu dispositivo
-• Bloqueo por PIN y huella; contenido oculto en el selector de apps
-• Modo disfraz: el nombre y el icono pasan a ser una app de notas corriente
-• Copias de seguridad cifradas con contraseña (Argon2id + AES-256-GCM)
-• Health Connect es opcional y no se activa si tú no quieres
-• Funciona sin conexión
-
-ACCESIBILIDAD
-• Seis idiomas: español, inglés, turco, alemán, francés y ruso
-• Modo de patrones para daltonismo: las fases no dependen solo del color
-• El diseño aguanta con texto grande
-• Widget de pantalla de inicio en dos tamaños
-
-GRATIS Y PREMIUM
-Todo está desbloqueado durante 30 días tras la instalación. Después el
-seguimiento de la regla sigue siendo gratuito (con anuncios); el registro
-diario, las estadísticas y el modo disfraz continúan con Premium.
-
-Esta app no da consejo médico ni es un método anticonceptivo. Consulta a un
-profesional sanitario ante cualquier duda de salud.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Modo Disfraz e icono oculto (Notas) ahora 100% gratis
+• Exportación gratuita en PDF médico, CSV y calendario ICS
+• Ahora disponible en 10 idiomas (incl. árabe, hindi y chino)
+• Mayor seguridad del PIN y estadísticas de ciclo mejoradas
 ```
 
 ---
 
-## Français (fr-FR)
+## `fr-FR` (Suivi des Règles)
 
-**Nom de l'application** (27)
+- **Title (29/30):** `Calendrier Règles & Ovulation`
+- **Short Description (72/80):** `Suivi des règles, ovulation et fertilité 100% privé, chiffré hors ligne.`
 
+### Full Description
+```text
+Calendrier Règles & Ovulation vous accompagne pour suivre vos cycles menstruels, votre période de fertilité, l'ovulation, les symptômes du SPM et votre température basale en toute sérénité.
+
+Respect total de votre vie privée : toutes vos données restent chiffrées sur votre appareil, sans création de compte ni serveur cloud.
+
+FONCTIONNALITÉS CLÉS
+• Prédictions intelligentes basées sur votre historique réel de cycles.
+• Calendrier clair et vue annuelle pour règles, fertilité, ovulation et notes quotidiennes.
+• Suivi complet : flux, plus de 25 symptômes, humeur, courbe BBT, tests LH, sommeil, eau et médicaments.
+• 4 modes dédiés : Règles, Projet bébé (TTC), Pilule contraceptive et Grossesse.
+• Mode Déguisement gratuit : changez l'icône en application Notes et protégez l'accès par PIN ou empreinte.
+• Exports gratuits : rapports PDF pour votre médecin, fichiers CSV et calendrier ICS sans abonnement.
+• Widget d'accueil et motifs accessibles.
+• 10 langues incluses.
+
+Avertissement médical : Ces prédictions sont fournies à titre purement informatif. Elles ne remplacent pas un avis médical et NE doivent PAS être utilisées comme méthode de contraception.
 ```
-Règles : Suivi & Calendrier
-```
 
-**Description courte** (78)
-
-```
-Calendrier des règles, prévisions et symptômes. Vos données restent chiffrées.
-```
-
-**Description complète**
-
-```
-Voyez d'un coup d'œil quand arrivent vos prochaines règles. L'application
-enregistre votre cycle, apprend de vos saisies et affine ses prévisions à
-mesure que vous l'utilisez.
-
-RÉPOND À LA QUESTION « QUAND ? »
-• Le plus grand texte de l'écran d'accueil est la réponse : aujourd'hui, demain ou dans N jours
-• L'anneau du cycle indique votre phase : menstruelle, folliculaire, ovulation, lutéale
-• En cas de retard, l'application le dit au lieu de compter vers une date déjà passée
-• Le calendrier réunit cycles passés, prévisions et fenêtre fertile
-• La vue annuelle compare douze mois sur un seul écran
-
-NOTEZ CE QUI COMPTE POUR VOUS
-• Abondance du flux, couleur, caillots, changements de protection
-• Symptômes et intensité, humeur, notes
-• Température basale : confirme l'ovulation à partir de vos propres mesures
-• Poids, eau, sommeil, médicaments, activité sexuelle
-• Les symptômes les plus notés remontent en haut de la liste
-
-DES STATISTIQUES ISSUES DE VOS DONNÉES
-• Historique des cycles, fréquence des symptômes, répartition de l'humeur, tendances de poids et de température
-• Observations personnelles tirées de vos enregistrements
-• Résumé PDF pour votre médecin ; export CSV et calendrier (.ics)
-
-QUATRE MODES
-• Suivi des règles
-• Grossesse
-• Pilule (21+7 : début de la pause, date de la nouvelle plaquette)
-• Désir d'enfant (fenêtre fertile et premier jour où un test a du sens)
-
-RAPPELS
-• Avant les règles, le jour de l'ovulation et quand la date prévue est passée
-• Rappels de médicaments et d'eau à vos horaires
-• Enregistrez directement depuis la notification
-• Option de notification discrète
-
-CONFIDENTIALITÉ PRISE AU SÉRIEUX
-• Aucun compte, aucune inscription : les données restent chiffrées sur l'appareil
-• Verrouillage par code et empreinte ; contenu masqué dans le sélecteur d'applications
-• Mode camouflage : le nom et l'icône deviennent une application de notes ordinaire
-• Sauvegardes chiffrées par mot de passe (Argon2id + AES-256-GCM)
-• Health Connect est facultatif et reste désactivé tant que vous ne l'activez pas
-• Fonctionne hors ligne
-
-ACCESSIBILITÉ
-• Six langues : français, anglais, turc, allemand, espagnol et russe
-• Mode motifs pour le daltonisme : les phases ne se distinguent pas que par la couleur
-• La mise en page tient avec de grandes tailles de texte
-• Widget d'écran d'accueil en deux tailles
-
-GRATUIT ET PREMIUM
-Tout est débloqué pendant 30 jours après l'installation. Ensuite, le suivi des
-règles reste gratuit (avec publicités) ; le suivi quotidien, les statistiques et
-le mode camouflage continuent avec Premium.
-
-Cette application ne constitue pas un avis médical et n'est pas une méthode de
-contraception. Consultez un professionnel de santé en cas de question.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3 :
+• Mode Déguisement (icône Notes discrète) désormais gratuit
+• Export PDF médical, CSV et calendrier ICS sans frais
+• Disponible en 10 langues dont l'arabe, l'hindi et le chinois
+• Sécurité PIN renforcée et statistiques de cycle affinées
 ```
 
 ---
 
-## Русский (ru-RU)
+## `ru-RU` (Календарь Месячных)
 
-**Название приложения** (24)
+- **Title (29/30):** `Календарь месячных и овуляции`
+- **Short Description (74/80):** `Приватный календарь цикла, овуляции и симптомов с шифрованием и ПИН-кодом.`
 
+### Full Description
+```text
+Календарь месячных и овуляции помогает отслеживать менструальный цикл, фертильное окно, дни овуляции, ПМС и базальную температуру (БТ) в спокойном и полностью приватном приложении.
+
+Никаких облачных серверов и слежки: все записи хранятся локально в зашифрованном виде на вашем устройстве — без регистрации и аккаунтов.
+
+ОСНОВНЫЕ ВОЗМОЖНОСТИ
+• Умный расчёт цикла и овуляции на основе вашей реальной истории.
+• Наглядный календарь и обзор года: месячные, прогноз, фертильные дни и овуляция.
+• Подробный дневник: интенсивность выделений, 25+ симптомов, настроение, график БТ, тесты ЛГ, сон, вода и лекарства.
+• 4 режима: Отслеживание цикла, Планирование беременности (ТТС), Приём таблеток и Беременность.
+• Бесплатный режим маскировки: смените значок на Заметки и защитите вход ПИН-кодом или биометрией.
+• Бесплатный экспорт отчётов PDF для врача, таблиц CSV и календаря ICS.
+• Виджет главного экрана и поддержка 10 языков.
+
+Медицинское предупреждение: Прогнозы носят исключительно информационный характер, не заменяют консультацию врача и НЕ должны использоваться в качестве метода контрацепции.
 ```
-Трекер цикла и календарь
-```
 
-**Краткое описание** (69)
-
-```
-Календарь цикла, прогнозы и симптомы. Данные хранятся зашифрованными.
-```
-
-**Полное описание**
-
-```
-Сразу видно, когда ожидать следующие месячные. Приложение записывает цикл,
-учится на ваших записях и уточняет прогнозы по мере использования.
-
-ОТВЕЧАЕТ НА ВОПРОС «КОГДА?»
-• Самый крупный текст на главном экране — это и есть ответ: сегодня, завтра или через N дней
-• Кольцо цикла показывает фазу: менструальная, фолликулярная, овуляция, лютеиновая
-• Если месячные задерживаются, приложение так и говорит, а не ведёт отсчёт к прошедшей дате
-• В календаре вместе видны прошлые циклы, прогнозы и фертильное окно
-• Годовой обзор сравнивает двенадцать месяцев на одном экране
-
-ОТМЕЧАЙТЕ ТО, ЧТО ВАЖНО ВАМ
-• Обильность выделений, цвет, сгустки, смены прокладок
-• Симптомы и их интенсивность, настроение, заметки
-• Базальная температура — подтверждает овуляцию по вашим измерениям
-• Вес, вода, сон, лекарства, половая активность
-• Часто отмечаемые симптомы поднимаются в начало списка
-
-СТАТИСТИКА ПО ВАШИМ ДАННЫМ
-• История циклов, частота симптомов, распределение настроения, динамика веса и температуры
-• Персональные наблюдения из ваших записей
-• Сводка в PDF для врача; экспорт в CSV и календарь (.ics)
-
-ЧЕТЫРЕ РЕЖИМА
-• Отслеживание месячных
-• Беременность
-• Таблетки (21+7: когда начинается перерыв и когда новая упаковка)
-• Планирование беременности (фертильное окно и первый день, когда тест имеет смысл)
-
-НАПОМИНАНИЯ
-• Перед месячными, в день овуляции и когда предполагаемая дата прошла
-• Напоминания о лекарствах и воде в удобное вам время
-• Запись прямо из уведомления
-• Возможность нейтральных уведомлений
-
-ПРИВАТНОСТЬ ВСЕРЬЁЗ
-• Без аккаунта и регистрации — данные остаются на устройстве в зашифрованном виде
-• Блокировка PIN-кодом и отпечатком; содержимое скрыто в списке приложений
-• Режим маскировки: имя и значок становятся обычным приложением для заметок
-• Резервные копии с шифрованием по паролю (Argon2id + AES-256-GCM)
-• Health Connect подключается только по вашему желанию
-• Работает без интернета
-
-ДОСТУПНОСТЬ
-• Шесть языков: русский, английский, турецкий, немецкий, испанский, французский
-• Режим узоров для дальтонизма — фазы различаются не только цветом
-• Вёрстка не ломается при крупном шрифте
-• Виджет на главный экран в двух размерах
-
-БЕСПЛАТНО И PREMIUM
-После установки 30 дней открыто всё. Затем отслеживание месячных остаётся
-бесплатным (с рекламой); ежедневные записи, статистика и режим маскировки
-продолжают работать с Premium.
-
-Приложение не даёт медицинских советов и не является способом контрацепции.
-По вопросам здоровья обращайтесь к специалисту.
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Режим маскировки (значок Заметок и скрытый экран) теперь бесплатный
+• Бесплатный экспорт PDF для врача, CSV и календаря ICS
+• Поддержка 10 языков, включая арабский, хинди и китайский
+• Усиленная защита ПИН-кода и улучшенная статистика цикла
 ```
 
 ---
 
-## Yükleme notları
+## `pt-BR` (Ciclo e Menstruação)
 
-- **Varsayılan dil** Türkçe seçilirse diğer beşi çeviri olarak eklenir; hangisi
-  varsayılan olursa listeleme o dille açılır.
-- **Ekran görüntüsü metinleri de yerelleştirilebilir.** Play her dil için ayrı
-  görsel kabul ediyor; tek set görsel yüklersen hepsinde o görünür.
-- **Kısa açıklama arama sonuçlarında görünür**, tam açıklama görünmez. Anahtar
-  kelimeler (adet, regl, döngü, takvim, ovülasyon) kısa açıklamada ve uygulama
-  adında ağırlık taşır.
-- **"Ücretsiz ve Premium" bölümü zorunlu değil ama iade talebini azaltır**:
-  30 günün sonunda ne olacağını baştan söylüyor.
-- Play sağlık politikası gereği **doğum kontrolü iması yok**; metinlerde bunu
-  açıkça reddeden bir cümle var. Bu cümleleri silme.
+- **Title (28/30):** `Calendário Menstrual e Ciclo`
+- **Short Description (70/80):** `Rastreador menstrual e ovulação 100% privado, offline e criptografado.`
+
+### Full Description
+```text
+Calendário Menstrual e Ciclo ajuda você a acompanhar sua menstruação, período fértil, dias de ovulação, sintomas de TPM e temperatura basal (BBT) com total tranquilidade e privacidade.
+
+Seus dados íntimos nunca vão para a nuvem: tudo fica armazenado localmente e criptografado no seu aparelho, sem exigir conta ou login.
+
+PRINCIPAIS RECURSOS
+• Previsões Inteligentes: Calcula automaticamente a duração média do seu ciclo, próxima menstruação e ovulação.
+• Calendário Claro e Visão Anual: Dias menstruais, previsões, fertilidade e anotações diárias.
+• Diário Completo: Intensidade do fluxo, mais de 25 sintomas, humor, gráfico de BBT, testes de LH, sono, água e medicamentos.
+• 4 Modos Dedicados: Menstruação, Tentante (TTC), Lembrete de Pílula e Gravidez.
+• Modo Disfarce Gratuito: Mude o ícone para Notas e proteja o acesso com PIN ou biometria.
+• Exportação Gratuita: Gere relatórios em PDF para consultas médicas, planilhas CSV e arquivos ICS sem bloqueios.
+• Widget para tela inicial e padrões acessíveis para daltonismo.
+• 10 idiomas integrados.
+
+Aviso médico e anticoncepcional: As previsões são apenas informativas e para bem-estar pessoal. Não substituem orientação médica e NÃO devem ser usadas como método contraceptivo.
+```
+
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• Modo Disfarce e ícone oculto (Notas) agora 100% gratuitos
+• Exportação grátis em PDF médico, CSV e calendário ICS
+• Agora disponível em 10 idiomas (incluindo árabe, hindi e chinês)
+• PIN mais seguro e estatísticas de ciclo aprimoradas
+```
+
+---
+
+## `ar` (متابعة الدورة الشهرية)
+
+- **Title (28/30):** `تتبع الدورة الشهرية والتبويض`
+- **Short Description (60/80):** `تقويم دورة وتبويض خاص 100%، مشفر بدون إنترنت ومع وضع التخفي.`
+
+### Full Description
+```text
+تطبيق تتبع الدورة الشهرية والتبويض يساعدكِ على متابعة دورتكِ، نافذة الخصوبة، أيام التبويض، أعراض ما قبل الدورة ودرجة حرارة الجسم الأساسية (BBT) في واجهة هادئة تحترم خصوصيتك بالكامل.
+
+بياناتكِ الصحية لا تغادر هاتفكِ أبداً: كل السجلات تُحفظ محلياً ومشفرة على جهازكِ بدون حسابات أو خوادم سحابية.
+
+أبرز المميزات
+• توقعات ذكية تتعلم من سجل دوراتكِ لتقدير موعد الدورة القادمة والتبويض بدقة.
+• تقويم واضح وعرض سنوي لأيام الحيض وأيام الخصوبة والتبويض.
+• سجل يومي شامل: غزارة التدفق، أكثر من 25 عرضاً، المزاج، منحنى الحرارة BBT، اختبارات الإباضة LH، النوم، الماء والأدوية.
+• 4 أوضاع متخصصة: متابعة الدورة، التخطيط للحمل (TTC)، تذكير حبوب منع الحمل، ووضع الحمل.
+• وضع التخفي المجاني: تمويه أيقونة التطبيق وواجهته كمفكرة ملاحظات مع قفل PIN وبصمة.
+• تصدير مجاني لتقارير PDF للأطباء وملفات CSV وICS بدون قيود.
+• واجهة عربية متكاملة + 9 لغات عالمية أخرى.
+
+تنبيه طبي ومنع الحمل: التوقعات والمعلومات في التطبيق مخصصة للمتابعة الشخصية فقط، ولا تُعد استشارة طبية، ويجب عدم استخدامها إطلاقاً كوسيلة لمنع الحمل.
+```
+
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• وضع التخفي (أيقونة الملاحظات والشاشة المموهة) أصبح مجانياً بالكامل
+• تصدير مجاني لتقارير PDF الطبية وملفات CSV و ICS
+• دعم 10 لغات عالمية مع واجهة عربية متكاملة من اليمين لليسار
+• تعزيز أمان رمز PIN وتحسين إحصائيات الدورة
+```
+
+---
+
+## `hi-IN` (पीरियड और साइकिल ट्रैकर)
+
+- **Title (26/30):** `पीरियड और ओव्यूलेशन ट्रैकर`
+- **Short Description (66/80):** `निजी और एन्क्रिप्टेड पीरियड कैलेंडर, ओव्यूलेशन व फर्टिलिटी ट्रैकर।`
+
+### Full Description
+```text
+पीरियड और ओव्यूलेशन ट्रैकर आपको अपने मासिक धर्म चक्र, फर्टाइल विंडो, ओव्यूलेशन दिनों, पीएमएस लक्षणों और बेसल बॉडी टेम्परेचर (BBT) को शांत व पूरी तरह निजी तरीके से ट्रैक करने में मदद करता है।
+
+आपका स्वास्थ्य डेटा केवल आपके फ़ोन पर रहता है — बिना किसी क्लाउड या लॉगिन के, स्थानीय रूप से एन्क्रिप्टेड।
+
+मुख्य विशेषताएँ
+• स्मार्ट साइकिल अनुमान: आपके लॉग इतिहास के आधार पर अगले पीरियड और ओव्यूलेशन का सटीक अनुमान।
+• साफ़ कैलेंडर और वार्षिक दृश्य: पीरियड, उपजाऊ दिन और दैनिक नोट्स एक साथ देखें।
+• संपूर्ण स्वास्थ्य डायरी: फ्लो, 25+ लक्षण, मूड, BBT चार्ट, LH टेस्ट, नींद, पानी और दवाइयाँ।
+• 4 विशेष मोड: पीरियड ट्रैकिंग, गर्भधारण प्रयास (TTC), पिल रिमाइंडर और गर्भावस्था मोड।
+• मुफ़्त डिज़गाइज़ मोड: ऐप आइकन को नोट्स में बदलें और पिन/बायोमेट्रिक लॉक से सुरक्षित रखें।
+• मुफ़्त PDF, CSV और ICS एक्सपोर्ट बिना किसी शुल्क के।
+• हिंदी सहित 10 भाषाओं का समर्थन।
+
+चिकित्सीय और गर्भनिरोधक अस्वीकरण: ऐप के अनुमान केवल व्यक्तिगत जानकारी और स्वास्थ्य ट्रैकिंग के लिए हैं। यह चिकित्सीय सलाह नहीं है और इसे गर्भनिरोधक (गर्भधारण रोकने के तरीके) के रूप में उपयोग नहीं किया जाना चाहिए।
+```
+
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3:
+• डिज़गाइज़ मोड (गुप्त नोट्स आइकन व स्क्रीन) अब पूरी तरह मुफ़्त
+• डॉक्टर के लिए PDF रिपोर्ट, CSV और ICS कैलेंडर एक्सपोर्ट मुफ़्त
+• हिंदी, अरबी और चीनी सहित 10 भाषाओं में उपलब्ध
+• बेहतर पिन सुरक्षा और साइकिल विश्लेषण
+```
+
+---
+
+## `zh-CN` (经期与排卵日历)
+
+- **Title (9/30):** `经期追踪与排卵日历`
+- **Short Description (26/80):** `纯本地加密的私密经期记录、排卵日历与生理期症状助手。`
+
+### Full Description
+```text
+经期追踪与排卵日历帮助您以宁静、私密的方式记录月经周期、易孕期、排卵日、经前综合症 (PMS) 及基础体温 (BBT)。
+
+您的私密健康数据绝不上传云端：所有记录均在本地加密保存，无需注册账号，零云端追踪。
+
+核心功能
+• 智能周期预测：根据过往记录自动调整平均周期，清晰展示下次经期、易孕窗口与排卵日倒计时。
+• 直观日历与年度视图：经期、预测日期、排卵标记和每日记录一眼看清。
+• 全面健康日志：记录经量、25+ 种身体与情绪症状、基础体温 BBT 曲线、LH 排卵试纸、睡眠、饮水与用药。
+• 4 种专属模式：经期追踪、备孕模式 (TTC)、避孕药提醒与孕期模式。
+• 免费伪装模式：将应用图标与首页伪装为普通记事本，搭配 PIN 与生物识别锁保护隐私。
+• 免费导出数据：无付费墙限制，随时导出就诊 PDF 报告、CSV 表格与 ICS 日历。
+• 桌面小组件与色盲友好纹理视图。
+• 内置包括简体中文在内的 10 种语言。
+
+医疗与避孕免责声明：本应用的所有预测与分析仅供参考与个人健康记录，不构成医疗建议，也绝不可用于避孕或预防妊娠。
+```
+
+### Release Notes (`1.1.3+10`)
+```text
+v1.1.3：
+• 伪装模式（记事本图标与伪装界面）现已完全免费
+• 免费导出医生版 PDF 报告、CSV 表格及 ICS 日历文件
+• 支持简体中文、阿拉伯语、印地语等共 10 种语言
+• 强化 PIN 密码安全并优化周期统计图表
+```
+
+---

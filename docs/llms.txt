@@ -1,0 +1,33 @@
+# Cycle & Period Tracker — Regl ve Döngü Takip
+
+> Privacy-first, 100% offline & AES-256 encrypted menstrual cycle, period, ovulation, fertility, BBT, and pregnancy tracker Android app by CEY Studio (package: `com.regl.regl_takip`).
+
+## Quick Facts
+
+- **Developer**: CEY Studio
+- **Platform**: Android (`com.regl.regl_takip` on Google Play)
+- **Website & Privacy Policy**: https://dehbkoclugu-afk.github.io/regl-takip/
+- **Google Play Listing**: https://play.google.com/store/apps/details?id=com.regl.regl_takip
+- **Contact Email**: dehbkoclugu@gmail.com
+- **Storage & Privacy Architecture**: 100% local on-device storage using AES-256 encrypted Hive boxes (`FlutterSecureStorage`), zero mandatory accounts, zero external health data servers.
+- **Supported Languages (10)**: Turkish (`tr`), English (`en`), German (`de`), Spanish (`es`), French (`fr`), Russian (`ru`), Portuguese (`pt`), Arabic (`ar`, RTL), Hindi (`hi`), and Simplified Chinese (`zh`).
+
+## Core Capabilities
+
+- **Smart Cycle & Period Predictions**: Adaptive cycle-length prediction algorithm using logged period history, fertile window estimation, and ovulation estimation supported by basal body temperature (BBT) shift and LH test logs.
+- **4 Dedicated Tracking Modes**: Period Tracking, Trying to Conceive (TTC with LH & fertility score), Birth Control Pill Reminders, and Pregnancy Mode.
+- **Daily Wellness Logging**: Menstrual flow intensity & color, clots, 25+ physical/emotional/skin/digestive symptoms, mood, BBT curve, water intake, sleep duration & quality, weight, medications, and intimacy notes.
+- **Free Disguise Mode & Lock**: Camouflage app name and icon as a working Notes app (`DecoyNotesScreen`), protected with salted SHA-256 PIN lock and optional biometric unlock, plus screenshot protection.
+- **Free Data Export & Encrypted Backups**: Doctor-ready PDF cycle reports, CSV spreadsheets, ICS calendar exports, and password/local JSON backups without paywall locks.
+- **Android Home Screen Widget & Accessibility**: Home screen cycle status widget localized in all 10 languages and color-blind friendly phase pattern overlays.
+- **Pricing Model**: 30-day full free trial of advanced analytics and wellness logs; core period tracking, calendar, Disguise Mode, and PDF/CSV/ICS exports remain free. Optional AdMob rewarded/subscription plans via Google Play Billing.
+
+## Medical Disclaimer
+
+Cycle & Period Tracker provides informational and personal wellness tracking only. Predictions do not constitute medical advice and must NOT be used as a contraceptive method or to prevent pregnancy. Users should consult a qualified healthcare professional for medical guidance.
+
+## Canonical Resources
+
+- Landing Page & Bilingual Privacy Policy: https://dehbkoclugu-afk.github.io/regl-takip/
+- Sitemap: https://dehbkoclugu-afk.github.io/regl-takip/sitemap.xml
+- GitHub Repository: https://github.com/dehbkoclugu-afk/regl-takip

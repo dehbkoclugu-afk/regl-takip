@@ -1,50 +1,357 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gizlilik Politikası / Privacy Policy — Regl Takip</title>
-<style>
-  :root {
-    --bg: #FDF2F8; --surface: #FFFFFF; --ink: #2D2D3A; --muted: #6E6E7A;
-    --accent: #9A3F5F; --border: #F0E8EE;
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Döngü Takip (Regl &amp; Yumurtlama Takvimi) — Gizli, Şifreli &amp; Çevrimdışı | CEY Studio</title>
+  <meta name="description" content="Gizlilik odaklı, %100 çevrimdışı ve AES-256 şifreli regl, yumurtlama, doğurganlık ve BBT takip uygulaması. Ücretsiz Kılık Değiştirme Modu, PDF/CSV/ICS dışa aktarım ve 10 dil desteği." />
+  <meta name="keywords" content="regl takip, adet takvimi, döngü takip, yumurtlama hesaplama, period tracker, ovulation calendar, private period app, disguise mode, BBT tracker, CEY Studio" />
+  <meta name="author" content="CEY Studio" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://dehbkoclugu-afk.github.io/regl-takip/" />
+  <link rel="alternate" type="text/plain" title="LLMs Summary" href="https://dehbkoclugu-afk.github.io/regl-takip/llms.txt" />
+  <link rel="icon" type="image/png" href="store-icon-512.png" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Döngü Takip — Regl &amp; Yumurtlama Takvimi" />
+  <meta property="og:title" content="Döngü Takip — %100 Gizli, Şifreli Regl &amp; Yumurtlama Takvimi" />
+  <meta property="og:description" content="Verileriniz asla buluta gitmez. Ücretsiz Not Defteri Kılık Değiştirme Modu, ücretsiz doktor PDF raporu, BBT &amp; LH takibi ve 10 dil desteği." />
+  <meta property="og:url" content="https://dehbkoclugu-afk.github.io/regl-takip/" />
+  <meta property="og:image" content="https://dehbkoclugu-afk.github.io/regl-takip/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:locale:alternate" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Döngü Takip — Private Cycle &amp; Period Tracker" />
+  <meta name="twitter:description" content="100% offline &amp; AES-256 encrypted period, ovulation &amp; fertility calendar with free Disguise Mode and free PDF/CSV/ICS export." />
+  <meta name="twitter:image" content="https://dehbkoclugu-afk.github.io/regl-takip/og-cover.png" />
+
+  <!-- Schema.org MobileApplication + FAQPage JSON-LD for Search & GEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "Döngü Takip: Regl & Yumurtlama",
+        "alternateName": ["Period & Cycle Tracker", "Regl Takip", "Cycle Tracker"],
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Android",
+        "softwareVersion": "1.1.3",
+        "inLanguage": ["tr", "en", "de", "es", "fr", "ru", "pt", "ar", "hi", "zh"],
+        "url": "https://dehbkoclugu-afk.github.io/regl-takip/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.regl.regl_takip",
+        "image": "https://dehbkoclugu-afk.github.io/regl-takip/og-cover.png",
+        "author": {
+          "@type": "Organization",
+          "name": "CEY Studio",
+          "email": "dehbkoclugu@gmail.com"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "100% offline AES-256 encrypted local storage (Hive)",
+          "Smart cycle length adaptation and next period predictions",
+          "Free Stealth Disguise Mode with Notes app icon & PIN/biometric lock",
+          "Free PDF doctor reports, CSV backups, and ICS calendar export",
+          "4 modes: Period Tracking, Trying to Conceive (TTC), Pill Reminder, Pregnancy",
+          "BBT temperature, LH test, 25+ symptoms, mood, sleep, water & medication logs",
+          "Android home screen widget and color-blind friendly patterns",
+          "10 languages supported natively"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are my cycle and health data stored on external servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All personal cycle, symptom, BBT, and wellness records stay 100% on your device in AES-256 encrypted local storage without mandatory accounts or cloud tracking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Disguise Mode and PDF export free in Cycle & Period Tracker?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both Stealth Disguise Mode (custom Notes icon and decoy Notes screen with PIN/biometrics) and PDF, CSV, and ICS exports are free with zero paywall lock-in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Regl Takip uygulaması doğum kontrol yöntemi olarak kullanılabilir mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hayır. Uygulamadaki tahminler yalnızca kişisel bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez ve doğum kontrolü veya gebelikten korunma amacıyla kullanılmamalıdır."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which languages does Cycle & Period Tracker support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Version 1.1.3 supports 10 languages natively: Turkish, English, German, Spanish, French, Russian, Portuguese, Arabic (RTL), Hindi, and Simplified Chinese."
+            }
+          }
+        ]
+      }
+    ]
   }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #140C1A; --surface: #251A30; --ink: #E8E0F0; --muted: #A098B0;
-      --accent: #E8A0BF; --border: #3A2E48; }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.65; padding: 24px;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border);
-    border-radius: 20px; padding: 32px; margin: 20px 0;
-  }
-  h1 { font-size: 1.7rem; margin: 0 0 4px; }
-  h2 { font-size: 1.15rem; margin: 26px 0 8px; color: var(--accent); }
-  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 8px; }
-  ul { padding-left: 20px; }
-  li { margin: 4px 0; }
-  a { color: var(--accent); }
-  .lang-switch { text-align: center; margin: 8px 0 24px; }
-  .lang-switch a {
-    display: inline-block; padding: 8px 18px; margin: 0 4px;
-    border: 1px solid var(--border); border-radius: 999px;
-    text-decoration: none; font-weight: 600; color: var(--ink);
-  }
-  .foot { color: var(--muted); font-size: 0.85rem; text-align: center; margin: 24px 0; }
-</style>
+  </script>
+
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fff7f9;
+      --card: #ffffff;
+      --ink: #2b1822;
+      --muted: #6e525f;
+      --accent: #e14d7b;
+      --accent-dark: #be2a5b;
+      --border: #f2dce4;
+      --soft: #ffeef4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+    .lang {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .lang a {
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .lang a:hover { border-color: var(--accent); color: var(--accent); }
+    .hero {
+      background: linear-gradient(145deg, #ffffff 0%, #fff0f5 100%);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding: 24px 20px; }
+    }
+    .pill {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--accent-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn-primary {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 8px 20px rgba(225, 77, 123, 0.25);
+    }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 11px 18px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero-img img {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .feature {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .feature h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      color: var(--accent-dark);
+    }
+    .feature p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; color: var(--accent-dark); }
+    h2 { font-size: 1.12rem; margin: 22px 0 8px; color: var(--ink); }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
+    ul { padding-left: 20px; }
+    .faq-item { border-top: 1px solid var(--border); padding: 14px 0; }
+    .faq-item:first-of-type { border-top: 0; padding-top: 4px; }
+    .faq-item h3 { margin: 0 0 6px; font-size: 1rem; color: var(--ink); }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .disclaimer {
+      background: #fff3f6;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-top: 16px;
+    }
+    .foot { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 32px; }
+    .foot a { color: var(--accent-dark); text-decoration: none; }
+  </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="lang-switch">
-    <a href="#tr">Türkçe</a>
-    <a href="#en">English</a>
-  </div>
+  <nav>
+    <a class="brand" href="#top">
+      <img src="store-icon-512.png" alt="Döngü Takip App Icon" />
+      <span>Döngü Takip · Cycle Tracker</span>
+    </a>
+    <div class="lang">
+      <a href="#features">Özellikler / Features</a>
+      <a href="#faq">SSS / FAQ</a>
+      <a href="#tr">Gizlilik (TR)</a>
+      <a href="#en">Privacy (EN)</a>
+    </div>
+  </nav>
+
+  <section class="hero" id="top">
+    <div>
+      <span class="pill">100% Offline &amp; AES-256 Encrypted · 10 Languages</span>
+      <h1>Döngü Takip: Regl, Yumurtlama ve Gizlilik</h1>
+      <p>Verilerinizi buluta göndermeden adet döngünüzü, doğurganlık pencerenizi, BBT/LH kayıtlarınızı ve 25+ semptomunuzu takip edin. Ücretsiz Kılık Değiştirme Modu ve ücretsiz PDF/CSV/ICS dışa aktarım.</p>
+      <p><em>Track periods, fertile windows, ovulation &amp; BBT locally with zero cloud servers — now in 10 languages with free Disguise Mode and free doctor PDFs.</em></p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.regl.regl_takip" target="_blank" rel="noopener">Google Play'den İndir / Get on Play</a>
+        <a class="btn-secondary" href="llms.txt">AI / llms.txt Summary</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="og-cover.png" alt="Döngü Takip - Cycle &amp; Period Tracker Preview" />
+    </div>
+  </section>
+
+  <section class="grid" id="features">
+    <div class="feature">
+      <h3>%100 Çevrimdışı Şifreleme</h3>
+      <p>Tüm sağlık kayıtlarınız AES-256 ile cihazınızda şifrelenir (Hive + SecureStorage). Hesap veya bulut gerekmez.</p>
+    </div>
+    <div class="feature">
+      <h3>Ücretsiz Kılık Değiştirme Modu</h3>
+      <p>Uygulama simgesini gizli Not Defteri'ne çevirin; PIN ve parmak iziyle ekstra mahremiyet sağlayın.</p>
+    </div>
+    <div class="feature">
+      <h3>Ücretsiz PDF, CSV &amp; ICS Rapor</h3>
+      <p>Doktor ziyaretleri için PDF döngü özeti, CSV veri yedeği veya takvime ICS aktarımı hiçbir ücret duvarı olmadan açık.</p>
+    </div>
+    <div class="feature">
+      <h3>4 Mod &amp; 10 Dil Desteği</h3>
+      <p>Regl, Hamile Kalma (TTC + LH), Hap ve Gebelik modları; Türkçe, EN, DE, ES, FR, RU, PT, AR, HI, ZH.</p>
+    </div>
+  </section>
+
+  <section class="card" id="faq">
+    <h1>Sık Sorulan Sorular / FAQ</h1>
+    <div class="faq-item">
+      <h3>Sağlık ve döngü verilerim sunuculara yükleniyor mu?</h3>
+      <p>Hayır. Tüm döngü tarihleri, semptomlar, bazal vücut ısısı ve notlar yalnızca kendi telefonunuzda şifreli olarak saklanır. Bulut senkronizasyonu veya zorunlu üyelik yoktur.</p>
+    </div>
+    <div class="faq-item">
+      <h3>How does Stealth Disguise Mode work?</h3>
+      <p>From Settings, you can switch the launcher icon and app name to look like a plain Notes app. Opening it displays a functioning Decoy Notes screen until you perform your unlock action + PIN/biometrics.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Are PDF doctor reports and calendar exports free?</h3>
+      <p>Yes. Exporting PDF reports, CSV files, and ICS calendar events is 100% free in version 1.1.3+ alongside a 30-day full trial of advanced charts.</p>
+    </div>
+    <div class="disclaimer">
+      <strong>Tıbbi ve Doğum Kontrolü Uyarısı / Medical Disclaimer:</strong> Uygulamadaki tahminler yalnızca bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez ve <strong>doğum kontrol yöntemi (gebelikten korunma) olarak kullanılmamalıdır</strong>. Predictions do not constitute medical advice and must NOT be used to prevent pregnancy.
+    </div>
+  </section>
 
   <div class="card" id="tr">
     <h1>Gizlilik Politikası</h1>
@@ -154,7 +461,7 @@
     <strong>Developer:</strong> CEY Studio</p>
   </div>
 
-  <p class="foot">© 2026 CEY Studio · Regl Takip</p>
+  <p class="foot">© 2026 CEY Studio · Regl Takip · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a></p>
 </div>
 </body>
 </html>
