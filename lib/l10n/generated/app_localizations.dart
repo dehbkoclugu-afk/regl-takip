@@ -2628,23 +2628,11 @@ abstract class AppLocalizations {
   /// **'Kişisel içgörüler ve faz ipucu bildirimleri'**
   String get paywallFeatureInsights;
 
-  /// No description provided for @paywallFeatureExport.
-  ///
-  /// In tr, this message translates to:
-  /// **'PDF / CSV dışa aktarma'**
-  String get paywallFeatureExport;
-
   /// No description provided for @paywallFeatureHealth.
   ///
   /// In tr, this message translates to:
   /// **'Health Connect aktarımı'**
   String get paywallFeatureHealth;
-
-  /// No description provided for @paywallFeatureDisguise.
-  ///
-  /// In tr, this message translates to:
-  /// **'Gizli mod ve Notlar kılığı'**
-  String get paywallFeatureDisguise;
 
   /// No description provided for @paywallFeatureNoAds.
   ///
@@ -3743,12 +3731,6 @@ abstract class AppLocalizations {
   /// In tr, this message translates to:
   /// **'Verileriniz okunamadı'**
   String get dataResetTitle;
-
-  /// No description provided for @dataResetBody.
-  ///
-  /// In tr, this message translates to:
-  /// **'Uygulama verileri bu cihazda çözülemedi. Bu genellikle telefon değişiminde veya sistem yedeğinden geri yüklemede olur: veriler cihaza özel bir anahtarla şifrelenir ve bu anahtar yeni cihaza taşınamaz. Uygulama sıfırdan başlatıldı.\n\nVerilerinizi cihazlar arasında taşımak için Ayarlar > Verileri Yedekle ile düzenli JSON yedeği alın.'**
-  String get dataResetBody;
 
   /// No description provided for @pinSet.
   ///

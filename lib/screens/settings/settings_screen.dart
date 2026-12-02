@@ -640,7 +640,7 @@ class SettingsScreen extends ConsumerWidget {
                 if (val) {
                   final success = await showPinSetupDialog(context);
                   if (success) {
-                    ref
+                    await ref
                         .read(userProfileProvider.notifier)
                         .saveProfile(pinEnabled: true);
                     if (context.mounted) {
@@ -707,12 +707,13 @@ class SettingsScreen extends ConsumerWidget {
                     if (!context.mounted) return;
                     final pinSet = await showPinSetupDialog(context);
                     if (!pinSet) return;
-                    ref
+                    await ref
                         .read(userProfileProvider.notifier)
-                        .saveProfile(pinEnabled: true);
+                        .saveProfile(pinEnabled: true, biometricEnabled: true);
+                    return;
                   }
                 }
-                ref
+                await ref
                     .read(userProfileProvider.notifier)
                     .saveProfile(biometricEnabled: val);
               },
@@ -906,7 +907,6 @@ class SettingsScreen extends ConsumerWidget {
               l10n.exportPdfReport,
               AppColors.error,
               () async {
-                if (!ensurePremiumAccess(context, ref)) return;
                 final exportService = ExportService();
                 final periods = ref.read(periodRecordsProvider);
                 final dailyLogs = ref.read(dailyLogProvider);
@@ -939,7 +939,6 @@ class SettingsScreen extends ConsumerWidget {
               l10n.exportCsvFile,
               AppColors.success,
               () async {
-                if (!ensurePremiumAccess(context, ref)) return;
                 final exportService = ExportService();
                 final periods = ref.read(periodRecordsProvider);
                 final dailyLogs = ref.read(dailyLogProvider);
@@ -969,7 +968,6 @@ class SettingsScreen extends ConsumerWidget {
               l10n.exportCalendarFile,
               AppColors.primaryDeep,
               () async {
-                if (!ensurePremiumAccess(context, ref)) return;
                 final exportService = ExportService();
                 try {
                   final path = await exportService.exportCalendar(
@@ -1749,7 +1747,7 @@ class SettingsScreen extends ConsumerWidget {
         borderRadius: BorderRadius.circular(14),
         items: [
           DropdownMenuItem(value: 0, child: Text(l10n.leadSameDay)),
-          for (final d in const [1, 2, 3, 5, 7])
+          for (final d in const [1, 2, 3, 4, 5, 6, 7])
             DropdownMenuItem(value: d, child: Text(l10n.leadNDaysBefore(d))),
         ],
         onChanged: (value) {
@@ -1936,9 +1934,7 @@ class _DisguiseTileState extends ConsumerState<_DisguiseTile> {
         onChanged: _enabled == null
             ? null
             : (value) async {
-                // Gizli mod premium kapsamı; KAPATMAK her zaman serbest
-                // (aboneliği biten kullanıcı kılıkta mahsur kalmamalı)
-                if (value && !ensurePremiumAccess(context, ref)) return;
+                // Gizli mod güvenlik özelliği olduğu için tüm kullanıcılara açıktır.
                 final ok = await DisguiseService.setDisguise(value);
                 if (!ok) return;
                 // Launcher kimliği değiştiği anda sağlık kısayolları da

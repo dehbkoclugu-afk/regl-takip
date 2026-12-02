@@ -1,5 +1,6 @@
 import 'dart:convert';
 import 'dart:io';
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:in_app_purchase/in_app_purchase.dart';
 
 class VerifiedEntitlement {
@@ -13,7 +14,14 @@ class VerifiedEntitlement {
 /// grants a new entitlement. No store secrets belong in the mobile binary.
 class PurchaseVerifier {
   static const endpoint = String.fromEnvironment('PURCHASE_VERIFY_URL');
-  static bool get configured => Uri.tryParse(endpoint)?.scheme == 'https';
+
+  @visibleForTesting
+  static bool isValidEndpoint(String url) {
+    final uri = Uri.tryParse(url.trim());
+    return uri != null && uri.scheme == 'https' && uri.host.isNotEmpty;
+  }
+
+  static bool get configured => isValidEndpoint(endpoint);
 
   Future<VerifiedEntitlement> verify(PurchaseDetails purchase) async {
     if (!configured) {
@@ -22,7 +30,7 @@ class PurchaseVerifier {
     final client = HttpClient()
       ..connectionTimeout = const Duration(seconds: 15);
     try {
-      final request = await client.postUrl(Uri.parse(endpoint));
+      final request = await client.postUrl(Uri.parse(endpoint.trim()));
       request.headers.contentType = ContentType.json;
       request.followRedirects = false;
       request.write(

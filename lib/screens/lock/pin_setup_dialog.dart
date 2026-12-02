@@ -63,6 +63,8 @@ class _PinVerifyScreenState extends State<_PinVerifyScreen> {
       if (!mounted) return;
       if (remaining > 0) _startCountdown(remaining);
       setState(() => _lockoutRestored = true);
+    }).catchError((_) {
+      if (mounted) setState(() => _lockoutRestored = true);
     });
   }
 
@@ -111,29 +113,71 @@ class _PinVerifyScreenState extends State<_PinVerifyScreen> {
 
   Future<void> _verify() async {
     setState(() => _isVerifying = true);
-    final stored = await _storage.read(key: 'app_pin');
-    if (stored == null) {
-      // Kayıt yoksa doğrulanacak şey de yok — engel olma
-      if (mounted) Navigator.of(context).pop(true);
-      return;
-    }
-    final ok = await compute(verifyPinTask, [stored, _pin]);
-    if (!mounted) return;
-    if (ok) {
-      await _lockout.clear();
+    final entered = _pin;
+    try {
+      final raw = await _storage.read(key: 'app_pin');
+      if (raw == null || !PinUtils.isValidStoredFormat(raw)) {
+        if (!mounted) return;
+        final l10n = AppLocalizations.of(context)!;
+        setState(() {
+          _isError = true;
+          _pin = '';
+        });
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(l10n.pinUnavailableRecovery)),
+        );
+        return;
+      }
+      final stored = await upgradePlaintextPin(raw, (v) async {
+        try {
+          await _storage.write(key: 'app_pin', value: v);
+        } catch (_) {
+          // Yazma hatası doğrulamayı engellemesin; sonraki açılışta tekrar denenir.
+        }
+      });
+      final ok = await compute(verifyPinTask, [stored, entered]);
       if (!mounted) return;
-      Navigator.of(context).pop(true);
-      return;
+      if (ok) {
+        if (!PinUtils.isModern(stored)) {
+          try {
+            final upgraded = await compute(encodePinTask, entered);
+            await _storage.write(key: 'app_pin', value: upgraded);
+          } catch (_) {
+            // Yükseltme yazılamasa da geçerli PIN doğrulandı.
+          }
+        }
+        try {
+          await _lockout.clear();
+        } catch (_) {}
+        if (!mounted) return;
+        Navigator.of(context).pop(true);
+        return;
+      }
+      HapticFeedback.heavyImpact();
+      var lockoutSeconds = 0;
+      try {
+        lockoutSeconds = await _lockout.registerFailure();
+      } catch (_) {}
+      if (!mounted) return;
+      if (lockoutSeconds > 0) _startCountdown(lockoutSeconds);
+      setState(() {
+        _isError = true;
+        _pin = '';
+      });
+    } catch (_) {
+      if (mounted) {
+        final l10n = AppLocalizations.of(context)!;
+        setState(() {
+          _isError = true;
+          _pin = '';
+        });
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(l10n.errorOccurred(l10n.retry))),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _isVerifying = false);
     }
-    HapticFeedback.heavyImpact();
-    final lockoutSeconds = await _lockout.registerFailure();
-    if (!mounted) return;
-    if (lockoutSeconds > 0) _startCountdown(lockoutSeconds);
-    setState(() {
-      _isError = true;
-      _pin = '';
-      _isVerifying = false;
-    });
   }
 
   @override
@@ -278,13 +322,29 @@ class _PinSetupScreenState extends State<_PinSetupScreen> {
     }
 
     setState(() => _isSaving = true);
-    // PBKDF2 türetmesi isolate'ta: UI donmasın
-    final encoded = await compute(encodePinTask, _pin);
-    await _storage.write(key: 'app_pin', value: encoded);
-    // Yeni PIN kurulduysa eski kilitlenme sayacı da sıfırlanmalı
-    await _storage.delete(key: 'pin_failed_attempts');
-    await _storage.delete(key: 'pin_lockout_until');
-    if (mounted) Navigator.of(context).pop(true);
+    try {
+      // PBKDF2 türetmesi isolate'ta: UI donmasın
+      final encoded = await compute(encodePinTask, _pin);
+      await _storage.write(key: 'app_pin', value: encoded);
+      // Yeni PIN kurulduysa eski kilitlenme sayacı da sıfırlanmalı
+      await _storage.delete(key: 'pin_failed_attempts');
+      await _storage.delete(key: 'pin_lockout_until');
+      if (mounted) Navigator.of(context).pop(true);
+    } catch (_) {
+      if (mounted) {
+        final l10n = AppLocalizations.of(context)!;
+        setState(() {
+          _pin = '';
+          _firstPin = null;
+          _isConfirming = false;
+        });
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text(l10n.errorOccurred(l10n.retry))),
+        );
+      }
+    } finally {
+      if (mounted) setState(() => _isSaving = false);
+    }
   }
 
   @override

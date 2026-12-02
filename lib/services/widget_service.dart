@@ -168,6 +168,8 @@ class WidgetService {
       'periodStarted': 'Месячные начались',
     },
     'pt': {
+      'daysLate': 'dias de atraso',
+      'notes': 'Notas',
       'day': 'Dia',
       'daysLeft': 'dias restantes',
       'today': 'Hoje!',
@@ -180,6 +182,8 @@ class WidgetService {
       'periodStarted': 'Minha menstruação começou',
     },
     'ar': {
+      'daysLate': 'أيام تأخير',
+      'notes': 'ملاحظات',
       'day': 'اليوم',
       'daysLeft': 'أيام متبقية',
       'today': 'اليوم!',
@@ -192,6 +196,8 @@ class WidgetService {
       'periodStarted': 'بدأت دورتي الشهرية',
     },
     'hi': {
+      'daysLate': 'दिन की देरी',
+      'notes': 'टिप्पणियाँ',
       'day': 'दिन',
       'daysLeft': 'दिन बाकी',
       'today': 'आज!',
@@ -204,6 +210,8 @@ class WidgetService {
       'periodStarted': 'मेरा मासिक धर्म शुरू हुआ',
     },
     'zh': {
+      'daysLate': '天延迟',
+      'notes': '注释',
       'day': '天',
       'daysLeft': '天后',
       'today': '今天！',
@@ -216,6 +224,13 @@ class WidgetService {
       'periodStarted': '月经开始了',
     },
   };
+
+  @visibleForTesting
+  static Set<String> get supportedLocales => _strings.keys.toSet();
+
+  @visibleForTesting
+  static bool hasTranslation(String locale, String key) =>
+      _strings[locale]?.containsKey(key) ?? false;
 
   static String _t(String locale, String key) =>
       _strings[locale]?[key] ?? _strings['en']![key]!;

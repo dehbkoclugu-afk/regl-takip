@@ -1472,13 +1472,7 @@ class AppLocalizationsTr extends AppLocalizations {
       'Kişisel içgörüler ve faz ipucu bildirimleri';
 
   @override
-  String get paywallFeatureExport => 'PDF / CSV dışa aktarma';
-
-  @override
   String get paywallFeatureHealth => 'Health Connect aktarımı';
-
-  @override
-  String get paywallFeatureDisguise => 'Gizli mod ve Notlar kılığı';
 
   @override
   String get paywallFeatureNoAds => 'Reklamsız deneyim';
@@ -2289,10 +2283,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Verileriniz okunamadı';
-
-  @override
-  String get dataResetBody =>
-      'Uygulama verileri bu cihazda çözülemedi. Bu genellikle telefon değişiminde veya sistem yedeğinden geri yüklemede olur: veriler cihaza özel bir anahtarla şifrelenir ve bu anahtar yeni cihaza taşınamaz. Uygulama sıfırdan başlatıldı.\n\nVerilerinizi cihazlar arasında taşımak için Ayarlar > Verileri Yedekle ile düzenli JSON yedeği alın.';
 
   @override
   String get pinSet => 'PIN başarıyla ayarlandı';

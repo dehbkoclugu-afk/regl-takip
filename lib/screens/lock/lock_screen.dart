@@ -72,13 +72,24 @@ class _LockScreenState extends ConsumerState<LockScreen> {
   Future<void> _checkPinAvailability() async {
     final profile = ref.read(userProfileProvider);
     if (profile?.pinEnabled != true) return;
+    final String? stored;
     try {
-      final stored = await _storage.read(key: 'app_pin');
-      if (mounted && stored == null) {
-        setState(() => _pinUnavailable = true);
-      }
+      stored = await _storage.read(key: 'app_pin');
     } catch (_) {
       if (mounted) setState(() => _pinUnavailable = true);
+      return;
+    }
+    if (stored == null || !PinUtils.isValidStoredFormat(stored)) {
+      if (mounted) setState(() => _pinUnavailable = true);
+      return;
+    }
+    try {
+      await upgradePlaintextPin(
+        stored,
+        (v) => _storage.write(key: 'app_pin', value: v),
+      );
+    } catch (_) {
+      // Yükseltme yazılamadıysa PIN hâlâ okunabilir; girişte yeniden denenir.
     }
   }
 
@@ -133,10 +144,15 @@ class _LockScreenState extends ConsumerState<LockScreen> {
   }
 
   Future<void> _restoreLockout() async {
-    final remaining = await _lockout.remainingSeconds();
-    if (!mounted) return;
-    if (remaining > 0) _startLockoutCountdown(remaining);
-    setState(() => _lockoutRestored = true);
+    try {
+      final remaining = await _lockout.remainingSeconds();
+      if (!mounted) return;
+      if (remaining > 0) _startLockoutCountdown(remaining);
+    } catch (_) {
+      // Depo okunamazsa kilit ekranı yine de girişe açılır.
+    } finally {
+      if (mounted) setState(() => _lockoutRestored = true);
+    }
   }
 
   void _startLockoutCountdown(int seconds) {
@@ -219,22 +235,51 @@ class _LockScreenState extends ConsumerState<LockScreen> {
     final entered = _enteredPin;
 
     try {
-      final stored = await _storage.read(key: 'app_pin');
-      if (stored == null) {
-        if (mounted) setState(() => _pinUnavailable = true);
+      final String? raw;
+      try {
+        raw = await _storage.read(key: 'app_pin');
+      } catch (_) {
+        if (mounted) {
+          setState(() {
+            _pinUnavailable = true;
+            _enteredPin = '';
+          });
+        }
         return;
       }
+      if (raw == null || !PinUtils.isValidStoredFormat(raw)) {
+        if (mounted) {
+          setState(() {
+            _pinUnavailable = true;
+            _enteredPin = '';
+          });
+        }
+        return;
+      }
+      final stored = await upgradePlaintextPin(raw, (v) async {
+        try {
+          await _storage.write(key: 'app_pin', value: v);
+        } catch (_) {
+          // Yükseltme yazılamadıysa da PIN doğrulanabilir; sonraki açılışta tekrar denenir.
+        }
+      });
 
       // PBKDF2 50k tur — UI thread'i kilitlememek için isolate'ta
       final isMatch = await compute(verifyPinTask, [stored, entered]);
 
       if (isMatch) {
         if (!PinUtils.isModern(stored)) {
-          // Eski format (düz metin / tuzsuz SHA-256) → tuzlu PBKDF2'ye yükselt
-          final upgraded = await compute(encodePinTask, entered);
-          await _storage.write(key: 'app_pin', value: upgraded);
+          try {
+            // Eski format (tuzsuz SHA-256) → tuzlu PBKDF2'ye yükselt
+            final upgraded = await compute(encodePinTask, entered);
+            await _storage.write(key: 'app_pin', value: upgraded);
+          } catch (_) {
+            // Yükseltme yazılamasa da geçerli PIN kilidi açmalı.
+          }
         }
-        await _clearFailedAttempts();
+        try {
+          await _clearFailedAttempts();
+        } catch (_) {}
         if (!mounted) return;
         widget.onUnlocked();
         return;
@@ -247,6 +292,13 @@ class _LockScreenState extends ConsumerState<LockScreen> {
         _isError = true;
         _enteredPin = '';
       });
+    } catch (_) {
+      if (mounted) {
+        setState(() {
+          _isError = true;
+          _enteredPin = '';
+        });
+      }
     } finally {
       if (mounted) setState(() => _isVerifying = false);
     }

@@ -44,9 +44,44 @@ void main() {
       expect(PinUtils.verifyPin(legacy, '9999'), isFalse);
     });
 
-    test('düz metin kaydı (en eski sürüm) hâlâ doğrulanır', () {
-      expect(PinUtils.verifyPin('1234', '1234'), isTrue);
-      expect(PinUtils.verifyPin('1234', '4321'), isFalse);
+    test('düz metin kaydı karşılaştırılmaz, PBKDF2ye yükseltilir', () async {
+      expect(PinUtils.verifyPin('1234', '1234'), isFalse);
+      expect(PinUtils.isPlaintext('1234'), isTrue);
+      expect(PinUtils.isPlaintext(PinUtils.hashPin('1234')), isFalse);
+
+      String? written;
+      final upgraded = await upgradePlaintextPin(
+        '1234',
+        (v) async => written = v,
+      );
+      expect(written, upgraded);
+      expect(PinUtils.isModern(upgraded), isTrue);
+      expect(PinUtils.verifyPin(upgraded, '1234'), isTrue);
+      expect(PinUtils.verifyPin(upgraded, '4321'), isFalse);
+
+      // Güncel kayıt dokunulmadan döner
+      written = null;
+      expect(await upgradePlaintextPin(upgraded, (v) async => written = v),
+          upgraded);
+      expect(written, isNull);
+    });
+
+    test('boş veya bozuk kayıt düz metin sanılmaz, yükseltilmez', () async {
+      expect(PinUtils.isPlaintext(''), isFalse);
+      expect(PinUtils.isPlaintext('invalid'), isFalse);
+      expect(PinUtils.isPlaintext(r'pbkdf2$bad'), isFalse);
+      expect(PinUtils.isValidStoredFormat(''), isFalse);
+      expect(PinUtils.isValidStoredFormat('invalid'), isFalse);
+      expect(PinUtils.isValidStoredFormat('1234'), isTrue);
+      expect(PinUtils.isValidStoredFormat(PinUtils.hashPin('1234')), isTrue);
+      expect(
+        PinUtils.isValidStoredFormat(PinUtils.encodePin('1234', rounds: rounds)),
+        isTrue,
+      );
+
+      String? written;
+      expect(await upgradePlaintextPin('', (v) async => written = v), '');
+      expect(written, isNull);
     });
 
     test('yükseltilen kayıt modern formatta doğrulanır', () {

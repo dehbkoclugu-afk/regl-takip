@@ -1480,14 +1480,7 @@ class AppLocalizationsPt extends AppLocalizations {
       'Insights pessoais e notificações de dicas de fase';
 
   @override
-  String get paywallFeatureExport => 'Exportação de PDF/CSV';
-
-  @override
   String get paywallFeatureHealth => 'Sincronização do Conexão Saúde';
-
-  @override
-  String get paywallFeatureDisguise =>
-      'Modo de disfarce com o chamariz de Notas';
 
   @override
   String get paywallFeatureNoAds => 'Experiência sem anúncios';
@@ -2305,10 +2298,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Não foi possível ler seus dados';
-
-  @override
-  String get dataResetBody =>
-      'Não foi possível descriptografar os dados do app neste dispositivo. Isso geralmente acontece após trocar de telefone ou restaurar um backup do sistema: os dados são criptografados com uma chave específica do dispositivo que não pode ser movida para um novo dispositivo. O aplicativo começou do zero.\n\nPara mover seus dados entre dispositivos, exporte um backup JSON regularmente em Configurações > Fazer backup de dados.';
 
   @override
   String get pinSet => 'PIN definido com sucesso';

@@ -4,7 +4,7 @@ class AppConstants {
   /// Ayarlar ekranındaki sürüm. pubspec.yaml'daki `version`ın ad kısmıyla
   /// aynı olmalı (test bunu denetler). Eskiden ekranda '1.1.0' elle
   /// yazılıydı, mağazadaki sürüm ise 1.1.1'di.
-  static const String appVersion = '1.1.2';
+  static const String appVersion = '1.1.3';
 
   // Varsayılan değerler
   static const int defaultCycleLength = 28;

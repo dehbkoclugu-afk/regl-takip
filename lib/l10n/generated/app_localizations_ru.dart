@@ -1473,14 +1473,7 @@ class AppLocalizationsRu extends AppLocalizations {
       'Личные закономерности и подсказки по фазам';
 
   @override
-  String get paywallFeatureExport => 'Экспорт PDF / CSV';
-
-  @override
   String get paywallFeatureHealth => 'Синхронизация с Health Connect';
-
-  @override
-  String get paywallFeatureDisguise =>
-      'Режим маскировки с приложением «Заметки»';
 
   @override
   String get paywallFeatureNoAds => 'Без рекламы';
@@ -2295,10 +2288,6 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Не удалось прочитать данные';
-
-  @override
-  String get dataResetBody =>
-      'Данные приложения не удалось расшифровать на этом устройстве. Обычно так бывает после смены телефона или восстановления системной копии: данные зашифрованы ключом, привязанным к устройству, и он не переносится. Приложение начало работу заново.\n\nЧтобы переносить данные между устройствами, регулярно экспортируйте JSON-копию в Настройки > Резервная копия.';
 
   @override
   String get pinSet => 'PIN-код установлен';

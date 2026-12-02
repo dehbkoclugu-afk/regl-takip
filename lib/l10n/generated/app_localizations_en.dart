@@ -1477,13 +1477,7 @@ class AppLocalizationsEn extends AppLocalizations {
       'Personal insights and phase-tip notifications';
 
   @override
-  String get paywallFeatureExport => 'PDF / CSV export';
-
-  @override
   String get paywallFeatureHealth => 'Health Connect sync';
-
-  @override
-  String get paywallFeatureDisguise => 'Disguise mode with the Notes decoy';
 
   @override
   String get paywallFeatureNoAds => 'Ad-free experience';
@@ -2296,10 +2290,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'Your data could not be read';
-
-  @override
-  String get dataResetBody =>
-      'App data could not be decrypted on this device. This usually happens after switching phones or restoring a system backup: data is encrypted with a device-specific key that cannot move to a new device. The app has started fresh.\n\nTo move your data between devices, export a JSON backup regularly via Settings > Back up data.';
 
   @override
   String get pinSet => 'PIN set successfully';

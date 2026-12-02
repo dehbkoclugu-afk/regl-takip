@@ -1476,13 +1476,7 @@ class AppLocalizationsEs extends AppLocalizations {
   String get paywallFeatureInsights => 'Patrones personales y avisos por fase';
 
   @override
-  String get paywallFeatureExport => 'Exportación PDF / CSV';
-
-  @override
   String get paywallFeatureHealth => 'Sincronización con Health Connect';
-
-  @override
-  String get paywallFeatureDisguise => 'Modo camuflaje con la app de Notas';
 
   @override
   String get paywallFeatureNoAds => 'Sin anuncios';
@@ -2298,10 +2292,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get dataResetTitle => 'No se pudieron leer tus datos';
-
-  @override
-  String get dataResetBody =>
-      'Los datos de la app no se pudieron descifrar en este dispositivo. Suele ocurrir tras cambiar de teléfono o restaurar una copia del sistema: los datos se cifran con una clave propia del dispositivo que no puede moverse a otro. La app ha empezado de cero.\n\nPara mover tus datos entre dispositivos, exporta regularmente una copia JSON en Ajustes > Copia de seguridad.';
 
   @override
   String get pinSet => 'PIN configurado';
