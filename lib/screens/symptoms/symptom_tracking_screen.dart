@@ -367,7 +367,7 @@ class _SymptomTrackingScreenState extends ConsumerState<SymptomTrackingScreen>
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.nSymptomsSaved(entries.length)),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

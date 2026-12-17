@@ -44,10 +44,10 @@ workflows:
           EOF
       - name: Build app bundle
         script: |
-          flutter build appbundle --release --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL"
+          flutter build appbundle --release --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
       - name: Build installable APKs
         script: |
-          flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL"
+          flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
     artifacts:
       - build/app/outputs/bundle/release/*.aab
       - build/app/outputs/flutter-apk/*.apk
@@ -109,7 +109,7 @@ workflows:
           xcode-project use-profiles
       - name: Flutter build ipa
         script: |
-          flutter build ipa --release --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --no-tree-shake-icons --export-options-plist=/Users/builder/export_options.plist
+          flutter build ipa --release --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN" --no-tree-shake-icons --export-options-plist=/Users/builder/export_options.plist
     artifacts:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log

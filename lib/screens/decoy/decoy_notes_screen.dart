@@ -22,7 +22,11 @@ class DecoyNotesScreen extends StatelessWidget {
     // görünmeli. Kendi küçük teması, uygulama temasından bağımsız.
     final decoyTheme = ThemeData(
       useMaterial3: true,
-      colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF546E7A)),
+      brightness: Theme.of(context).brightness,
+      colorScheme: ColorScheme.fromSeed(
+        seedColor: const Color(0xFF546E7A),
+        brightness: Theme.of(context).brightness,
+      ),
     );
 
     // Kendi Navigator'ı şart: bu ekran MaterialApp.builder katmanında,
@@ -61,12 +65,13 @@ class _DecoyNotesScreenState extends State<_DecoyNotesHome> {
 
   Future<void> _load() async {
     final prefs = await SharedPreferences.getInstance();
+    if (!mounted) return;
     final saved = prefs.getStringList(_prefsKey);
     final notes = saved ?? _starterNotes();
     if (saved == null) {
       await prefs.setStringList(_prefsKey, notes);
+      if (!mounted) return;
     }
-    if (!mounted) return;
     setState(() {
       _notes = notes;
       _loaded = true;
@@ -95,6 +100,13 @@ class _DecoyNotesScreenState extends State<_DecoyNotesHome> {
         'Week-end\nRanger la maison',
       ],
       'ru' => ['Список покупок\nМолоко, хлеб, кофе', 'Выходные\nУбраться дома'],
+      'pt' => [
+        'Lista de compras\nLeite, pão, café',
+        'Fim de semana\nArrumar a casa',
+      ],
+      'ar' => ['قائمة التسوق\nحليب، خبز، قهوة', 'عطلة نهاية الأسبوع\nترتيب المنزل'],
+      'hi' => ['खरीदारी की सूची\nदूध, ब्रेड, कॉफी', 'सप्ताहांत\nघर की सफाई'],
+      'zh' => ['购物清单\n牛奶、面包、咖啡', '周末计划\n整理房间'],
       _ => ['Shopping list\nMilk, bread, coffee', 'Weekend\nTidy the house'],
     };
   }
@@ -177,12 +189,16 @@ class _DecoyNotesScreenState extends State<_DecoyNotesHome> {
                   Icon(
                     Icons.sticky_note_2_outlined,
                     size: 56,
-                    color: Colors.grey.shade400,
+                    color: Theme.of(
+                      context,
+                    ).colorScheme.onSurfaceVariant.withValues(alpha: 0.7),
                   ),
                   const SizedBox(height: 12),
                   Text(
                     l10n.decoyEmpty,
-                    style: TextStyle(color: Colors.grey.shade600),
+                    style: TextStyle(
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
+                    ),
                   ),
                 ],
               ),

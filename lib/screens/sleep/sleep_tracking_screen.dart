@@ -386,7 +386,7 @@ class _SleepTrackingScreenState extends ConsumerState<SleepTrackingScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.sleepSaved),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();
@@ -413,7 +413,7 @@ class _SleepTrackingScreenState extends ConsumerState<SleepTrackingScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.recordDeleted),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

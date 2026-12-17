@@ -211,7 +211,7 @@ Future<void> showPeriodRecordEditor(
                     messenger.showSnackBar(
                       SnackBar(
                         content: Text(l10n.recordUpdated),
-                        backgroundColor: AppColors.success,
+                        backgroundColor: AppColors.successBanner,
                       ),
                     );
                   } on ArgumentError {
@@ -272,7 +272,7 @@ Future<void> showPeriodRecordEditor(
                     messenger.showSnackBar(
                       SnackBar(
                         content: Text(l10n.recordDeleted),
-                        backgroundColor: AppColors.success,
+                        backgroundColor: AppColors.successBanner,
                       ),
                     );
                   } catch (_) {

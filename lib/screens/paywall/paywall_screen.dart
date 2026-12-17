@@ -50,7 +50,7 @@ class _PaywallScreenState extends ConsumerState<PaywallScreen> {
         messenger.showSnackBar(
           SnackBar(
             content: Text(l10n.storeUnavailable),
-            backgroundColor: AppColors.warning,
+            backgroundColor: AppColors.warningBanner,
           ),
         );
       }

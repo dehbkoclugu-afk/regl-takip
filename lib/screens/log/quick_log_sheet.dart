@@ -242,7 +242,7 @@ class _QuickLogSheetState extends ConsumerState<_QuickLogSheet> {
     messenger.showSnackBar(
       SnackBar(
         content: Text(l10n.savedGeneric),
-        backgroundColor: AppColors.success,
+        backgroundColor: AppColors.successBanner,
       ),
     );
   }

@@ -337,7 +337,7 @@ class _WeightTrackingScreenState extends ConsumerState<WeightTrackingScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.recordDeleted),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();
@@ -371,7 +371,7 @@ class _WeightTrackingScreenState extends ConsumerState<WeightTrackingScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.weightSaved),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

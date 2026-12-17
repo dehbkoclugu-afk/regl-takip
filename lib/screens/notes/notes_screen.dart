@@ -250,7 +250,7 @@ class _NotesScreenState extends ConsumerState<NotesScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.noteSaved),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

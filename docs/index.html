@@ -44,6 +44,10 @@
         "softwareVersion": "1.1.3",
         "inLanguage": ["tr", "en", "de", "es", "fr", "ru", "pt", "ar", "hi", "zh"],
         "url": "https://dehbkoclugu-afk.github.io/regl-takip/",
+        "sameAs": [
+          "https://ceystudios.com.tr/apps/regl-takip/",
+          "https://github.com/dehbkoclugu-afk/regl-takip"
+        ],
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.regl.regl_takip",
         "image": "https://dehbkoclugu-afk.github.io/regl-takip/og-cover.png",
         "author": {
@@ -54,17 +58,19 @@
         "offers": {
           "@type": "Offer",
           "price": "0",
-          "priceCurrency": "USD"
+          "priceCurrency": "USD",
+          "description": "Free download with 30-day full trial and optional in-app subscriptions"
         },
         "featureList": [
           "100% offline AES-256 encrypted local storage (Hive)",
           "Smart cycle length adaptation and next period predictions",
-          "Free Stealth Disguise Mode with Notes app icon & PIN/biometric lock",
-          "Free PDF doctor reports, CSV backups, and ICS calendar export",
+          "Free Stealth Disguise Mode with Notes app icon & PBKDF2-HMAC-SHA256 PIN/biometric lock",
+          "Free PDF doctor reports, CSV backups, ICS calendar export, and password-encrypted backups",
+          "Optional Android Health Connect sync (read/write menstruation flow)",
           "4 modes: Period Tracking, Trying to Conceive (TTC), Pill Reminder, Pregnancy",
           "BBT temperature, LH test, 25+ symptoms, mood, sleep, water & medication logs",
-          "Android home screen widget and color-blind friendly patterns",
-          "10 languages supported natively"
+          "Android home screen widgets, one-tap notification actions & color-blind friendly patterns",
+          "10 languages supported natively (including RTL Arabic)"
         ]
       },
       {
@@ -263,8 +269,9 @@
       padding: 28px 32px;
       margin-bottom: 24px;
     }
-    h1 { font-size: 1.6rem; margin: 0 0 6px; color: var(--accent-dark); }
+    h1, .card-title { font-size: 1.6rem; margin: 0 0 6px; color: var(--accent-dark); }
     h2 { font-size: 1.12rem; margin: 22px 0 8px; color: var(--ink); }
+    h2.card-title { font-size: 1.55rem; margin: 0 0 8px; color: var(--accent-dark); }
     .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
     ul { padding-left: 20px; }
     .faq-item { border-top: 1px solid var(--border); padding: 14px 0; }
@@ -335,7 +342,7 @@
   </section>
 
   <section class="card" id="faq">
-    <h1>Sık Sorulan Sorular / FAQ</h1>
+    <h2 class="card-title">Sık Sorulan Sorular / FAQ</h2>
     <div class="faq-item">
       <h3>Sağlık ve döngü verilerim sunuculara yükleniyor mu?</h3>
       <p>Hayır. Tüm döngü tarihleri, semptomlar, bazal vücut ısısı ve notlar yalnızca kendi telefonunuzda şifreli olarak saklanır. Bulut senkronizasyonu veya zorunlu üyelik yoktur.</p>
@@ -354,9 +361,9 @@
   </section>
 
   <div class="card" id="tr">
-    <h1>Gizlilik Politikası</h1>
-    <p class="updated">Son güncelleme: 20 Temmuz 2026</p>
-    <p>CEY Studio olarak, "Döngü Takip - Regl &amp; Adet Takvimi" uygulamasını kullanırken gizliliğinize saygı duyuyoruz. Bu gizlilik politikası, uygulamamızın verilerinizi nasıl işlediğini açıklamaktadır.</p>
+    <h2 class="card-title">Gizlilik Politikası</h2>
+    <p class="updated">Son güncelleme: 18 Aralık 2026</p>
+    <p>CEY Studio olarak, "Döngü Takip: Regl &amp; Yumurtlama" uygulamasını kullanırken gizliliğinize saygı duyuyoruz. Bu gizlilik politikası, uygulamamızın verilerinizi nasıl işlediğini açıklamaktadır.</p>
 
     <h2>1. Toplanan Veriler</h2>
     <p>Uygulamamız aşağıdaki bilgileri yalnızca cihazınızda yerel olarak saklar:</p>
@@ -379,21 +386,23 @@
     <h2>4. Üçüncü Taraf Hizmetleri</h2>
     <p>Sağlık verileriniz hiçbir üçüncü tarafa gönderilmez. Uygulamanın çalışması için kullanılan üçüncü taraf hizmetleri şunlardır:</p>
     <ul>
-      <li><strong>Google Play Faturalandırma:</strong> Premium satın alma işlemleri için kullanılır. Bu işlemler Google'ın kendi gizlilik politikasına tabidir.</li>
-      <li><strong>Google AdMob:</strong> Ücretsiz sürümde reklam göstermek için kullanılır. AdMob, reklam sunumu için cihaz tanımlayıcıları gibi teknik veriler işleyebilir; sağlık verilerinize erişemez. AB/Birleşik Krallık kullanıcılarından reklam kişiselleştirme için ayrıca onay istenir. Premium sürümde reklam ve AdMob yoktur.</li>
+      <li><strong>Google Play Faturalandırma ve Satın Alma Doğrulama:</strong> Premium satın alma işlemleri için Google Play Billing kullanılır. Etkinleştirilmiş sürümlerde yalnızca satın alma makbuzu/ürün kimliği (sağlık verisi olmadan) abonelik hakkını doğrulamak için HTTPS üzerinden doğrulama sunucumuza gönderilir.</li>
+      <li><strong>Google AdMob:</strong> 30 günlük deneme sonrası ücretsiz sürümde açılış reklamı göstermek için kullanılır. AdMob, reklam sunumu için cihaz tanımlayıcıları gibi teknik veriler işleyebilir; sağlık verilerinize erişemez. AB/Birleşik Krallık kullanıcılarından reklam kişiselleştirme için ayrıca onay (UMP) istenir. Premium sürümde reklam ve AdMob yoktur.</li>
+      <li><strong>Health Connect (İsteğe Bağlı):</strong> Yalnızca siz açıkça izin verip tetiklediğinizde adet akışı kayıtları Android Health Connect ile okunur veya yazılır. Bu veriler sunucularımıza gönderilmez ve reklam için kullanılmaz.</li>
       <li><strong>Çökme raporlama (Sentry):</strong> Yalnızca etkinleştirilmiş sürümlerde, uygulama çökmelerinde teknik hata bilgisi gönderilir. Kişisel ve sağlık verisi gönderimi kapalıdır.</li>
     </ul>
 
     <h2>5. Bildirimler</h2>
     <p>Uygulama, hatırlatma bildirimleri göndermek için cihazınızın bildirim sistemini kullanır. Bu bildirimler tamamen yereldir ve herhangi bir sunucuya veri göndermez.</p>
 
-    <h2>6. Güvenlik</h2>
-    <p>Uygulama, PIN kodu ve biyometrik kimlik doğrulama (parmak izi/yüz tanıma) ile korunabilir. Bu güvenlik bilgileri cihazınızda şifreli olarak saklanır.</p>
+    <h2>6. Güvenlik ve Gizli Mod</h2>
+    <p>Uygulama, tuzlu PBKDF2-HMAC-SHA256 ile saklanan PIN kodu ve biyometrik kimlik doğrulama (parmak izi/yüz tanıma) ile korunabilir; bu güvenlik bilgileri cihazınızda şifreli tutulur. Ücretsiz Kılık Değiştirme Modu, uygulama simgesini ve adını nötr bir Not Defteri görünümüne dönüştürür ve ekran görüntüsü/son uygulamalar önizlemesini gizler. (Not: Kılık ekranındaki sahte dekor notları sağlık verisi değildir ve cihazda yerel olarak saklanır.)</p>
 
-    <h2>7. Veri Dışa Aktarma ve Silme</h2>
+    <h2>7. Veri Dışa Aktarma, Kullanım Ölçümü ve Silme</h2>
     <ul>
-      <li>Verilerinizi istediğiniz zaman CSV veya PDF formatında dışa aktarabilirsiniz.</li>
-      <li>Uygulamayı cihazınızdan kaldırdığınızda tüm verileriniz kalıcı olarak silinir.</li>
+      <li>Verilerinizi istediğiniz zaman ücretsiz olarak CSV, PDF, ICS takvim dosyası veya parolalı şifreli yedek formatında dışa aktarabilirsiniz.</li>
+      <li>Ayarlardaki "Kullanım ölçümü" varsayılan olarak kapalıdır; yalnızca cihaz içinde yerel sayaç tutar ve hiçbir sunucuya gönderilmez.</li>
+      <li>Uygulama içinden "Tüm verileri sil" seçeneğiyle veya uygulamayı kaldırarak tüm yerel verilerinizi kalıcı olarak silebilirsiniz.</li>
     </ul>
 
     <h2>8. Çocukların Gizliliği</h2>
@@ -408,9 +417,9 @@
   </div>
 
   <div class="card" id="en">
-    <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: July 20, 2026</p>
-    <p>At CEY Studio, we respect your privacy while you use the "Cycle Tracker - Period Calendar" app. This privacy policy explains how our app handles your data.</p>
+    <h2 class="card-title">Privacy Policy</h2>
+    <p class="updated">Last updated: December 18, 2026</p>
+    <p>At CEY Studio, we respect your privacy while you use the "Private Period &amp; Cycle Tracker" app. This privacy policy explains how our app handles your data.</p>
 
     <h2>1. Data We Collect</h2>
     <p>Our app stores the following information locally on your device only:</p>
@@ -433,21 +442,23 @@
     <h2>4. Third-Party Services</h2>
     <p>Your health data is never sent to any third party. The third-party services used for the app to operate are:</p>
     <ul>
-      <li><strong>Google Play Billing:</strong> Used for premium purchases. These transactions are subject to Google's own privacy policy.</li>
-      <li><strong>Google AdMob:</strong> Used to show ads in the free version. AdMob may process technical data such as device identifiers to serve ads; it cannot access your health data. Users in the EU/UK are separately asked for consent for ad personalization. The premium version contains no ads and no AdMob.</li>
+      <li><strong>Google Play Billing &amp; Purchase Verification:</strong> Used for premium purchases. In builds with verification enabled, only the store receipt token and product ID (never health data) are sent over HTTPS to verify subscription entitlements.</li>
+      <li><strong>Google AdMob:</strong> Used to show an opening interstitial ad in the free version after the 30-day trial. AdMob may process technical data such as device identifiers to serve ads; it cannot access your health data. Users in the EU/UK are separately asked for consent (UMP) for ad personalization. The premium version contains no ads and no AdMob.</li>
+      <li><strong>Health Connect (Optional):</strong> Only when you explicitly grant permission and trigger a sync are menstruation flow records read from or written to Android Health Connect. This data is never sent to our servers or used for advertising.</li>
       <li><strong>Crash reporting (Sentry):</strong> Only in builds where it is enabled, technical error information is sent when the app crashes. Sending of personal and health data is disabled.</li>
     </ul>
 
     <h2>5. Notifications</h2>
     <p>The app uses your device's notification system to deliver reminders. These notifications are entirely local and do not send data to any server.</p>
 
-    <h2>6. Security</h2>
-    <p>The app can be protected with a PIN code and biometric authentication (fingerprint/face recognition). This security information is stored encrypted on your device.</p>
+    <h2>6. Security &amp; Disguise Mode</h2>
+    <p>The app can be protected with a PIN code (stored using salted PBKDF2-HMAC-SHA256) and biometric authentication (fingerprint/face recognition), kept encrypted on your device. Free Disguise Mode switches the launcher icon and name to a plain Notes app and blocks screenshots/app-switcher previews when locked. (Decoy notes on the cover screen are not health data and stay locally on the device.)</p>
 
-    <h2>7. Data Export and Deletion</h2>
+    <h2>7. Data Export, Optional Usage Metrics &amp; Deletion</h2>
     <ul>
-      <li>You can export your data at any time in CSV or PDF format.</li>
-      <li>When you remove the app from your device, all of your data is permanently deleted.</li>
+      <li>You can export your data at any time for free as CSV, PDF, ICS calendar files, or password-encrypted backups.</li>
+      <li>Optional "Usage metrics" in Settings are off by default, kept strictly as local on-device counters, and never transmitted to any server.</li>
+      <li>You can permanently delete all local data via "Delete all data" in Settings or by uninstalling the app.</li>
     </ul>
 
     <h2>8. Children's Privacy</h2>
@@ -461,7 +472,7 @@
     <strong>Developer:</strong> CEY Studio</p>
   </div>
 
-  <p class="foot">© 2026 CEY Studio · Regl Takip · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a></p>
+  <p class="foot">© 2026 <a href="https://ceystudios.com.tr/apps/regl-takip/" target="_blank" rel="noopener">CEY Studio</a> · Regl Takip · <a href="llms.txt">llms.txt</a> · <a href="sitemap.xml">sitemap.xml</a></p>
 </div>
 </body>
 </html>

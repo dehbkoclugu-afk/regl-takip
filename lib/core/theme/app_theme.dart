@@ -130,9 +130,11 @@ class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: OutlinedButton.styleFrom(
-          foregroundColor: isDark ? AppColors.primaryLight : AppColors.primary,
+          foregroundColor: isDark
+              ? AppColors.primaryLight
+              : AppColors.primaryDeep,
           side: BorderSide(
-            color: isDark ? AppColors.primaryLight : AppColors.primary,
+            color: isDark ? AppColors.primaryLight : AppColors.primaryStrong,
             width: 1.5,
           ),
           padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 16),
@@ -179,6 +181,14 @@ class AppTheme {
       ),
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
+        backgroundColor: isDark ? AppColors.cardDark : AppColors.textPrimary,
+        contentTextStyle: const TextStyle(
+          fontFamily: _fontFamily,
+          fontSize: 14,
+          fontWeight: FontWeight.w600,
+          color: Colors.white,
+        ),
+        actionTextColor: Colors.white,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
     );

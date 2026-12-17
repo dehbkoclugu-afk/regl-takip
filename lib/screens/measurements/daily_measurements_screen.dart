@@ -524,7 +524,7 @@ class _DailyMeasurementsScreenState
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.savedGeneric),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

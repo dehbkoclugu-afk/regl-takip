@@ -3,6 +3,17 @@
 Kod tarafı hazır. Aşağıdakiler **senin Play Console / AdMob hesabınla** yapılacak
 web işleri. Her biri için tam değerler verildi — kopyala-yapıştır.
 
+## v1.1.3+10 Yayın Öncesi Hızlı Kontrol (Aralık 2026)
+
+1. **`PURCHASE_VERIFY_URL` (KRİTİK):** `server/billing/README.md` adımlarıyla ödeme doğrulama servisini HTTPS'e deploy et ve Codemagic `billing` grubuna + GitHub Secrets'a ekle. Bu URL olmadan `1.1.3+10`'da yeni Premium satın almalar fail-closed olarak başlamaz.
+2. **`SENTRY_DSN` (opsiyonel ama önerilir):** Codemagic / GitHub Secrets'a eklenirse üretim çökmeleri otomatik raporlanır (boşsa devre dışı kalır).
+3. **AdMob & Data Safety uyumu:** Kodda `google_mobile_ads` (açılış interstitial) aktif. Play Console'da **App content → Ads** mutlaka **"Evet, reklam içerir"** olmalı ve **Data safety**'de `Device or other IDs` (Collected + Shared, Advertising or marketing) beyan edilmeli. (Reklamları tamamen kaldıracaksan önce `google_mobile_ads` koddan silinmeli.)
+4. **Gizlilik Politikası URL'si:** Play Console'da hâlâ eski `flycricket.io` linki varsa `https://dehbkoclugu-afk.github.io/regl-takip/` ile değiştir.
+5. **Mağaza metni & sürüm uyumu:** Canlı mağaza açıklaması "Ücretsiz Kılık Değiştirme & PDF/CSV/ICS" diyor; `1.1.3+10` AAB'sini yayınlayarak canlı uygulamayı (`1.1.2`) bu vaatle eşle.
+6. **TR 4/6 ekran görüntüsü:** Kılık değiştirme ("Notlar") ekranındaki sahte notlar şu an İngilizce (`Shopping list...`); Türkçeleştirip 2. veya 3. sıraya taşı.
+7. **Fiziksel cihaz kontrolü:** `docs/cihaz-ve-magaza-dogrulama.md` içindeki temel akışları (Play sandbox satın alma/iptal/restore, bildirim, gizli mod, Health Connect) gerçek telefonda doğrula.
+8. **SEO indeksi:** Google Search Console'a `https://dehbkoclugu-afk.github.io/regl-takip/sitemap.xml` gönder.
+
 ---
 
 ## 0. Yüklenecek dosya

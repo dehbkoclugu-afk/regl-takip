@@ -196,6 +196,10 @@ class AppColors {
   static const Color error = Color(0xFFB04A4A);
   static const Color success = Color(0xFFA8D5BA);
   static const Color warning = Color(0xFFFFD9A0);
+  // SnackBar/banner zeminleri: beyaz metinle >=4.5:1 kontrast (pastel success/warning
+  // beyaz metinle ~1.4-1.8:1 verip okunmuyordu).
+  static const Color successBanner = fertileWindowText;
+  static const Color warningBanner = warningText;
 
   // Genel - Dark. Gerçek senaryo gece yatakta kayıt: zemin bir kademe
   // derin (morlaştırılmış açık tema değil, kendi gece sahnesi);

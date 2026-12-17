@@ -647,7 +647,7 @@ class SettingsScreen extends ConsumerWidget {
                       ScaffoldMessenger.of(context).showSnackBar(
                         SnackBar(
                           content: Text(l10n.pinSet),
-                          backgroundColor: AppColors.success,
+                          backgroundColor: AppColors.successBanner,
                         ),
                       );
                     }
@@ -673,7 +673,7 @@ class SettingsScreen extends ConsumerWidget {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
                         content: Text(l10n.pinRemoved),
-                        backgroundColor: AppColors.success,
+                        backgroundColor: AppColors.successBanner,
                       ),
                     );
                   }
@@ -696,7 +696,7 @@ class SettingsScreen extends ConsumerWidget {
                       ScaffoldMessenger.of(context).showSnackBar(
                         SnackBar(
                           content: Text(l10n.biometricNotAvailable),
-                          backgroundColor: AppColors.warning,
+                          backgroundColor: AppColors.warningBanner,
                         ),
                       );
                     }
@@ -1105,7 +1105,7 @@ class SettingsScreen extends ConsumerWidget {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(
                         content: Text(l10n.dataDeleted),
-                        backgroundColor: AppColors.success,
+                        backgroundColor: AppColors.successBanner,
                       ),
                     );
                     context.go('/onboarding');
@@ -1295,7 +1295,7 @@ class SettingsScreen extends ConsumerWidget {
     messenger.showSnackBar(
       SnackBar(
         content: Text(l10n.healthImportDone(result.ranges.length)),
-        backgroundColor: AppColors.success,
+        backgroundColor: AppColors.successBanner,
       ),
     );
   }
@@ -1445,7 +1445,7 @@ class SettingsScreen extends ConsumerWidget {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(l10n.backupRestored),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
     }

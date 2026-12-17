@@ -61,7 +61,8 @@ jobs:
         env:
           ALLOW_DEBUG_SIGNED_RELEASE: 'true'
           PURCHASE_VERIFY_URL: ${{ secrets.PURCHASE_VERIFY_URL }}
-        run: flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL"
+          SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
+        run: flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
 
       - name: Publish release
         uses: softprops/action-gh-release@v2

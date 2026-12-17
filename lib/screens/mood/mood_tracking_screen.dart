@@ -332,7 +332,7 @@ class _MoodTrackingScreenState extends ConsumerState<MoodTrackingScreen> {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
           content: Text(selected == null ? l10n.recordDeleted : l10n.moodSaved),
-          backgroundColor: AppColors.success,
+          backgroundColor: AppColors.successBanner,
         ),
       );
       Navigator.of(context).pop();

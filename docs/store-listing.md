@@ -12,14 +12,14 @@
 
 ## `en-US` (Cycle & Period Tracker)
 
-- **Title (22/30):** `Period & Cycle Tracker`
+- **Title (30/30):** `Private Period & Cycle Tracker`
 - **Short Description (75/80):** `Private period calendar, ovulation & fertility tracker with encrypted lock.`
 
 ### Full Description
 ```text
-Period & Cycle Tracker helps you understand your menstrual cycle, fertile window, ovulation days, PMS symptoms, and basal body temperature (BBT) in one calm, completely private app.
+Private Period & Cycle Tracker helps you understand your menstrual cycle, fertile window, ovulation days, PMS symptoms, and basal body temperature (BBT) in one calm, completely private app.
 
-Why keep your intimate health data on external servers? Cycle & Period Tracker stores everything locally in encrypted storage on your device — no account required and zero cloud tracking.
+Why keep your intimate health data on external servers? Private Period & Cycle Tracker stores everything locally in encrypted storage on your device — no account required and zero cloud tracking.
 
 KEY FEATURES
 • Smart Cycle & Period Predictions: Automatic cycle length adaptation based on your logged history, with clear countdowns for your next period, fertile window, and ovulation.
@@ -27,7 +27,8 @@ KEY FEATURES
 • BBT, LH Test & Daily Wellness Logs: Track flow intensity, clots, 25+ symptoms, mood, BBT temperature charts, sleep, water intake, medications, and intimacy notes.
 • 4 Dedicated Tracking Modes: Period Tracking, Trying to Conceive (TTC with LH/fertility scoring), Birth Control Pill reminders, and Pregnancy mode.
 • Free Stealth Disguise Mode: Camouflage the app icon and launch into a working Notes screen to keep your tracker discreet; unlock cleanly with your PIN or biometrics.
-• Free Exports & Encrypted Backups: Export doctor-ready PDF summaries, CSV spreadsheets, or ICS calendar files anytime — zero paywall lock-in.
+• Free Exports & Encrypted Backups: Export doctor-ready PDF summaries, CSV spreadsheets, ICS calendar files, or password-encrypted local backups anytime — zero paywall lock-in.
+• Health Connect & Quick Actions: Optional two-way Android Health Connect sync (read/write menstruation records only when you choose), one-tap notification actions, app shortcuts, and dark/system theme.
 • Home Screen Widget & Color-Blind Patterns: Quick glance status right on your home screen plus pattern overlays for accessibility.
 • 10 Languages Built In: Turkish, English, German, Spanish, French, Russian, Portuguese, Arabic, Hindi, and Simplified Chinese.
 
@@ -65,8 +66,9 @@ Neden en mahrem sağlık verileriniz bulut sunucularında tutulsun? Döngü Taki
 • Kapsamlı Günlük Kayıt: Akış yoğunluğu, 25+ fiziksel ve duygusal semptom, ruh hali, BBT ateşi, LH ovülasyon testi, su tüketimi, uyku ve ilaç hatırlatıcıları.
 • 4 Farklı Takip Modu: Regl Takibi, Hamile Kalmaya Çalışma (LH + doğurganlık skoru), Doğum Kontrol Hapı ve Gebelik Modu.
 • Ücretsiz Kılık Değiştirme Modu: Uygulama adını ve simgesini gizli Not Defteri'ne dönüştürün; PIN ve biyometrik kilitle tam gizlilik sağlayın.
-• Ücretsiz PDF, CSV ve ICS Dışa Aktarım: Doktorunuzla paylaşabileceğiniz PDF özetleri, CSV yedekleri ve takvim dosyalarını hiçbir kısıtlama olmadan dışa aktarın.
-• Ana Ekran Widget'ı ve Renk Körü Dostu Desenler: Uygulamayı açmadan durumunuzu görün.
+• Ücretsiz PDF, CSV, ICS ve Şifreli Yedek: Doktorunuzla paylaşabileceğiniz PDF özetleri, CSV tabloları, ICS takvim dosyaları ve parolalı şifreli yedekleri hiçbir kısıtlama olmadan dışa aktarın.
+• Health Connect ve Hızlı Erişim: İsteğe bağlı çift yönlü Android Health Connect eşitlemesi (yalnız siz istediğinizde okuma/yazma), bildirimden tek dokunuşla kayıt, uygulama kısayolları ve sistem/karanlık tema.
+• Ana Ekran Widget'ları ve Renk Körü Dostu Desenler: Uygulamayı açmadan iki farklı boyutta widget ile durumunuzu görün.
 • 10 Dil Desteği: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça, Portekizce, Arapça, Hintçe ve Çince.
 
 30 GÜN ÜCRETSİZ DENEME
@@ -311,8 +313,12 @@ v1.1.3:
 • संपूर्ण स्वास्थ्य डायरी: फ्लो, 25+ लक्षण, मूड, BBT चार्ट, LH टेस्ट, नींद, पानी और दवाइयाँ।
 • 4 विशेष मोड: पीरियड ट्रैकिंग, गर्भधारण प्रयास (TTC), पिल रिमाइंडर और गर्भावस्था मोड।
 • मुफ़्त डिज़गाइज़ मोड: ऐप आइकन को नोट्स में बदलें और पिन/बायोमेट्रिक लॉक से सुरक्षित रखें।
-• मुफ़्त PDF, CSV और ICS एक्सपोर्ट बिना किसी शुल्क के।
+• मुफ़्त PDF, CSV और ICS एक्सपोर्ट व पासवर्ड-एन्क्रिप्टेड बैकअप बिना किसी शुल्क के।
+• वैकल्पिक Health Connect सिंक, होम स्क्रीन विजेट, डार्क मोड और कलर-ब्लाइंड फ्रेंडली पैटर्न।
 • हिंदी सहित 10 भाषाओं का समर्थन।
+
+30 दिन का मुफ़्त ट्रायल
+सभी उन्नत चार्ट और स्वास्थ्य ट्रैकर 30 दिनों तक मुफ़्त आज़माएँ। बुनियादी पीरियड व कैलेंडर ट्रैकिंग, डिज़गाइज़ मोड और डेटा एक्सपोर्ट हमेशा मुफ़्त रहते हैं।
 
 चिकित्सीय और गर्भनिरोधक अस्वीकरण: ऐप के अनुमान केवल व्यक्तिगत जानकारी और स्वास्थ्य ट्रैकिंग के लिए हैं। यह चिकित्सीय सलाह नहीं है और इसे गर्भनिरोधक (गर्भधारण रोकने के तरीके) के रूप में उपयोग नहीं किया जाना चाहिए।
 ```
@@ -345,9 +351,12 @@ v1.1.3:
 • 全面健康日志：记录经量、25+ 种身体与情绪症状、基础体温 BBT 曲线、LH 排卵试纸、睡眠、饮水与用药。
 • 4 种专属模式：经期追踪、备孕模式 (TTC)、避孕药提醒与孕期模式。
 • 免费伪装模式：将应用图标与首页伪装为普通记事本，搭配 PIN 与生物识别锁保护隐私。
-• 免费导出数据：无付费墙限制，随时导出就诊 PDF 报告、CSV 表格与 ICS 日历。
-• 桌面小组件与色盲友好纹理视图。
+• 免费导出数据：无付费墙限制，随时导出就诊 PDF 报告、CSV 表格、ICS 日历与加密备份。
+• 可选 Health Connect 同步、桌面小组件、深色模式与色盲友好纹理视图。
 • 内置包括简体中文在内的 10 种语言。
+
+30 天免费试用
+所有高级图表与健康记录工具均可免费试用 30 天。基础经期与日历记录、伪装模式及数据导出永久免费。
 
 医疗与避孕免责声明：本应用的所有预测与分析仅供参考与个人健康记录，不构成医疗建议，也绝不可用于避孕或预防妊娠。
 ```
