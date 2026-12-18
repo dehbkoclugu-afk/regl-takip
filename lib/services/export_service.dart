@@ -14,6 +14,34 @@ import '../models/daily_log.dart';
 import '../models/user_profile.dart';
 
 class ExportService {
+  static Future<pw.ThemeData>? _pdfThemeFuture;
+
+  static Future<pw.ThemeData> _loadPdfTheme() {
+    return _pdfThemeFuture ??= () async {
+      // Default Helvetica'da Türkçe glifler (ğ, ş, İ, ı) yok — Nunito göm
+      final fontData = await rootBundle.load(
+        'assets/fonts/Nunito-Variable.ttf',
+      );
+      final nunito = pw.Font.ttf(fontData);
+      // Bundle fonts for offline reports; Nunito lacks these script glyphs.
+      final fallbackFonts = await Future.wait(
+        ['NotoSansArabic', 'NotoSansDevanagari', 'NotoSansSC'].map((
+          name,
+        ) async {
+          final data = await rootBundle.load('assets/fonts/$name.ttf');
+          return pw.Font.ttf(data);
+        }),
+      );
+      return pw.ThemeData.withFont(
+        base: nunito,
+        bold: nunito,
+        italic: nunito,
+        boldItalic: nunito,
+        fontFallback: fallbackFonts,
+      );
+    }();
+  }
+
   /// Dışa aktarma ve yedek dosyalarının ad önekleri (geçici dizin).
   static const exportFilePrefixes = [
     'period_tracker_',
@@ -210,25 +238,8 @@ class ExportService {
   }) async {
     final dateFormat = DateFormat('yyyy-MM-dd');
 
-    // Default Helvetica'da Türkçe glifler (ğ, ş, İ, ı) yok — Nunito göm
-    final fontData = await rootBundle.load('assets/fonts/Nunito-Variable.ttf');
-    final nunito = pw.Font.ttf(fontData);
-    // Bundle fonts for offline reports; Nunito lacks these script glyphs.
-    final fallbackFonts = await Future.wait(
-      ['NotoSansArabic', 'NotoSansDevanagari', 'NotoSansSC'].map((name) async {
-        final data = await rootBundle.load('assets/fonts/$name.ttf');
-        return pw.Font.ttf(data);
-      }),
-    );
-    final pdf = pw.Document(
-      theme: pw.ThemeData.withFont(
-        base: nunito,
-        bold: nunito,
-        italic: nunito,
-        boldItalic: nunito,
-        fontFallback: fallbackFonts,
-      ),
-    );
+    final pdfTheme = await _loadPdfTheme();
+    final pdf = pw.Document(theme: pdfTheme);
 
     // Sort periods by start date descending
     final sortedPeriods =

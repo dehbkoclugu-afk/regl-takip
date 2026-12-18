@@ -6,13 +6,16 @@ import { products, googleEntitlement, appleEntitlement } from './entitlements.mj
 
 const env = process.env;
 const google = new GoogleAuth({ scopes: ['https://www.googleapis.com/auth/androidpublisher'] });
+class BadRequestError extends Error {}
+
 let apple;
 function appleClient() {
   if (apple) return apple;
   const environment = env.APPLE_ENVIRONMENT === 'Sandbox' ? Environment.SANDBOX : Environment.PRODUCTION;
   const roots = [readFileSync(env.APPLE_ROOT_CERT ?? new URL('./AppleRootCA-G3.cer', import.meta.url))];
+  const privateKey = env.APPLE_PRIVATE_KEY?.replace(/\\n/g, '\n');
   apple = {
-    client: new AppStoreServerAPIClient(env.APPLE_PRIVATE_KEY, env.APPLE_KEY_ID,
+    client: new AppStoreServerAPIClient(privateKey, env.APPLE_KEY_ID,
       env.APPLE_ISSUER_ID, env.APPLE_BUNDLE_ID, environment),
     verifier: new SignedDataVerifier(roots, true, environment, env.APPLE_BUNDLE_ID,
       environment === Environment.PRODUCTION ? Number(env.APPLE_APP_ID) : undefined),
@@ -20,10 +23,14 @@ function appleClient() {
   return apple;
 }
 async function verify(input) {
-  if (!products.has(input.productId)) throw Error('Unknown product');
+  if (!input || typeof input !== 'object' || !products.has(input.productId)) {
+    throw new BadRequestError('Unknown product');
+  }
   if (input.platform === 'android') {
-    if (!env.GOOGLE_PACKAGE_NAME || typeof input.verificationData !== 'string' ||
-        input.verificationData.length > 16000) throw Error('Invalid request');
+    if (!env.GOOGLE_PACKAGE_NAME) throw Error('Missing package configuration');
+    if (typeof input.verificationData !== 'string' ||
+        input.verificationData.length === 0 ||
+        input.verificationData.length > 16000) throw new BadRequestError('Invalid request');
     const auth = await google.getClient();
     const prefix = 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/' +
       encodeURIComponent(env.GOOGLE_PACKAGE_NAME) + '/purchases/';
@@ -35,7 +42,7 @@ async function verify(input) {
     return googleEntitlement(result.data, input.productId);
   }
   if (input.platform === 'ios') {
-    if (!/^\d{1,40}$/.test(input.purchaseId ?? '')) throw Error('Invalid transaction');
+    if (!/^\d{1,40}$/.test(input.purchaseId ?? '')) throw new BadRequestError('Invalid transaction');
     const { client, verifier } = appleClient();
     const response = await client.getTransactionInfo(input.purchaseId);
     const transaction = await verifier.verifyAndDecodeTransaction(response.signedTransactionInfo);
@@ -61,11 +68,14 @@ async function verify(input) {
     }
     return matches.find(x => x.active) ?? { productId: input.productId, active: false, expiresAt: null };
   }
-  throw Error('Invalid platform');
+  throw new BadRequestError('Invalid platform');
 }
 createServer(async (request, response) => {
   response.setHeader('Content-Type', 'application/json');
   response.setHeader('Cache-Control', 'no-store');
+  if (request.url === '/health' && request.method === 'GET') {
+    response.writeHead(200).end('{"ok":true}'); return;
+  }
   if (request.url !== '/verify' || request.method !== 'POST') {
     response.writeHead(404).end('{}'); return;
   }
@@ -78,8 +88,12 @@ createServer(async (request, response) => {
     }
     const result = await verify(JSON.parse(Buffer.concat(chunks).toString('utf8')));
     response.writeHead(200).end(JSON.stringify(result));
-  } catch (_) {
+  } catch (err) {
     // Never log tokens, receipts, credentials or store response bodies.
+    if (err instanceof BadRequestError || err instanceof SyntaxError) {
+      response.writeHead(400).end(JSON.stringify({ error: 'invalid_request' }));
+      return;
+    }
     response.writeHead(503).end(JSON.stringify({ error: 'verification_unavailable' }));
   }
 }).listen(Number(env.PORT ?? 8080));

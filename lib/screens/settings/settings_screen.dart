@@ -866,15 +866,15 @@ class SettingsScreen extends ConsumerWidget {
                 final (message, color) = switch (result.status) {
                   HealthSyncResult.success => (
                     l10n.healthSyncSuccess,
-                    AppColors.success,
+                    AppColors.successBanner,
                   ),
                   HealthSyncResult.permissionDenied => (
                     l10n.healthSyncDenied,
-                    AppColors.warning,
+                    AppColors.warningBanner,
                   ),
                   HealthSyncResult.unavailable => (
                     l10n.healthSyncUnavailable,
-                    AppColors.warning,
+                    AppColors.warningBanner,
                   ),
                   HealthSyncResult.partial || HealthSyncResult.error => (
                     l10n.healthSyncFailed,
@@ -1228,11 +1228,11 @@ class SettingsScreen extends ConsumerWidget {
       final (message, color) = switch (result.status) {
         HealthSyncResult.permissionDenied => (
           l10n.healthSyncDenied,
-          AppColors.warning,
+          AppColors.warningBanner,
         ),
         HealthSyncResult.unavailable => (
           l10n.healthSyncUnavailable,
-          AppColors.warning,
+          AppColors.warningBanner,
         ),
         _ => (l10n.healthSyncFailed, AppColors.error),
       };

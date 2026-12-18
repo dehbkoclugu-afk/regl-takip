@@ -134,6 +134,24 @@ class HealthSyncService {
         jsonDecode(store.readMetadata(_ledgerKey) ?? '{}') as Map,
       );
       final plan = buildSyncPlan(records, logs);
+      if (ledger.isEmpty) {
+        final prefs = await SharedPreferences.getInstance();
+        final legacyEpoch = prefs.getInt(legacyLastSyncedKey);
+        final legacyDays = prefs.getStringList(syncedDaysKey);
+        if (legacyEpoch != null || legacyDays != null) {
+          final migrated = <String>{
+            ...migrateLegacySynced(legacyEpoch, periodDays(records)),
+            ...?legacyDays,
+          };
+          for (final key in migrated) {
+            final planned = plan[key];
+            if (planned != null) ledger[key] = planned;
+          }
+          await store.writeMetadata(_ledgerKey, jsonEncode(ledger));
+          await prefs.remove(legacyLastSyncedKey);
+          await prefs.remove(syncedDaysKey);
+        }
+      }
       final counts = await runHealthSyncBatch(
         plan: plan,
         ledger: ledger,
