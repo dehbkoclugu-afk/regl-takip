@@ -279,6 +279,10 @@
     .faq-item:first-of-type { border-top: 0; padding-top: 4px; }
     .faq-item h3 { margin: 0 0 6px; font-size: 1rem; color: var(--ink); }
     .faq-item p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .matrix { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.94rem; }
+    .matrix th, .matrix td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    .matrix th { color: var(--accent-dark); font-weight: 700; width: 42%; }
+    .matrix td { color: var(--ink); }
     .disclaimer {
       background: #fff3f6;
       border-left: 4px solid var(--accent);
@@ -340,6 +344,23 @@
       <h3>4 Mod &amp; 10 Dil Desteği</h3>
       <p>Regl, Hamile Kalma (TTC + LH), Hap ve Gebelik modları; Türkçe, EN, DE, ES, FR, RU, PT, AR, HI, ZH.</p>
     </div>
+  </section>
+
+  <section class="card" id="matrix">
+    <h2 class="card-title">Özellik &amp; Gizlilik Özeti / Quick Facts</h2>
+    <table class="matrix">
+      <tbody>
+        <tr><th>Hesap / Account Required</th><td>Hayır / No — 100% anonim kullanım</td></tr>
+        <tr><th>Bulut / Cloud Sync</th><td>Hayır / No — tüm sağlık verisi yalnızca cihazda (%100 offline)</td></tr>
+        <tr><th>Şifreleme / Encryption</th><td>AES-256 (Hive + SecureStorage) &amp; PBKDF2-HMAC-SHA256 PIN (50k tur)</td></tr>
+        <tr><th>Kılık Değiştirme / Disguise Mode</th><td>Ücretsiz / Free — çalışan Not Defteri, nötr simge ve nötr bildirimler</td></tr>
+        <tr><th>Dışa Aktarım / Export</th><td>Ücretsiz / Free — PDF doktor raporu, CSV, ICS takvim &amp; parolalı yedek</td></tr>
+        <tr><th>Health Connect</th><td>İsteğe bağlı çift yönlü / Optional read &amp; write (menstruation flow)</td></tr>
+        <tr><th>Modlar / Modes</th><td>Regl, TTC (LH + BBT), Doğum Kontrol Hapı (21+7), Gebelik</td></tr>
+        <tr><th>Diller / Languages</th><td>10 dil: TR, EN, DE, ES, FR, RU, PT, AR (RTL), HI, ZH</td></tr>
+        <tr><th>Deneme / Pricing</th><td>30 gün ücretsiz ve reklamsız tam deneme; çekirdek özellikler daima ücretsiz</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section class="card" id="faq">

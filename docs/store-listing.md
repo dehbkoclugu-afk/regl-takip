@@ -13,27 +13,30 @@
 ## `en-US` (Cycle & Period Tracker)
 
 - **Title (30/30):** `Private Period & Cycle Tracker`
-- **Short Description (75/80):** `Private period calendar, ovulation & fertility tracker with encrypted lock.`
+- **Short Description (75/80):** `Offline anonymous ovulation & fertility calendar. Disguise mode, PIN & BBT.`
 
 ### Full Description
 ```text
-Private Period & Cycle Tracker helps you understand your menstrual cycle, fertile window, ovulation days, PMS symptoms, and basal body temperature (BBT) in one calm, completely private app.
+Private Period & Cycle Tracker is an offline, anonymous menstrual cycle calendar and ovulation calculator built for real privacy. Track your period, fertile window, irregular cycles, PMS symptoms, cramps, and basal body temperature (BBT) in one calm, discreet period diary — no account required and zero cloud tracking.
 
-Why keep your intimate health data on external servers? Private Period & Cycle Tracker stores everything locally in encrypted storage on your device — no account required and zero cloud tracking.
+Why store your most intimate health data on external servers? Private Period & Cycle Tracker keeps everything 100% offline in AES-256 encrypted local storage on your device. No mandatory login, no profile on our servers, and complete control over your secret wellness log.
 
 KEY FEATURES
-• Smart Cycle & Period Predictions: Automatic cycle length adaptation based on your logged history, with clear countdowns for your next period, fertile window, and ovulation.
-• Clear Visual Calendar & Year View: Spot menstrual days, predicted periods, fertile days, ovulation markers, and daily logs at a glance.
-• BBT, LH Test & Daily Wellness Logs: Track flow intensity, clots, 25+ symptoms, mood, BBT temperature charts, sleep, water intake, medications, and intimacy notes.
-• 4 Dedicated Tracking Modes: Period Tracking, Trying to Conceive (TTC with LH/fertility scoring), Birth Control Pill reminders, and Pregnancy mode.
-• Free Stealth Disguise Mode: Camouflage the app icon and launch into a working Notes screen to keep your tracker discreet; unlock cleanly with your PIN or biometrics.
+• Smart Period Calculator & Irregular Cycle Predictions: Automatic cycle length adaptation based on your logged history, with clear countdowns for your next period, late/delayed period awareness, fertile window, and ovulation days.
+• Clear Visual Calendar & Year View: Spot menstrual days, predicted periods, fertile days, ovulation markers, and daily logs at a glance across months or a full 12-month ring.
+• BBT, LH Test & Daily Symptom Diary: Track flow intensity, clots, cramps, mood swings, 25+ physical and emotional symptoms, BBT temperature charts, LH ovulation tests, sleep, water intake, medications, and intimacy notes.
+• 4 Dedicated Tracking Modes: Period Tracking, Trying to Conceive (TTC with LH/fertility scoring), Birth Control Pill reminders (21+7), and Pregnancy mode.
+• Free Stealth Disguise Mode & Passcode Lock: Camouflage the app icon and launcher name into a working Notes app so your tracker stays secret on your home screen. Unlock cleanly with a salted PBKDF2 passcode/PIN, fingerprint or biometric lock, plus discreet neutral notifications and screenshot blocking.
 • Free Exports & Encrypted Backups: Export doctor-ready PDF summaries, CSV spreadsheets, ICS calendar files, or password-encrypted local backups anytime — zero paywall lock-in.
 • Health Connect & Quick Actions: Optional two-way Android Health Connect sync (read/write menstruation records only when you choose), one-tap notification actions, app shortcuts, and dark/system theme.
-• Home Screen Widget & Color-Blind Patterns: Quick glance status right on your home screen plus pattern overlays for accessibility.
-• 10 Languages Built In: Turkish, English, German, Spanish, French, Russian, Portuguese, Arabic, Hindi, and Simplified Chinese.
+• Home Screen Widgets & Color-Blind Patterns: Two widget sizes right on your home screen plus accessible pattern overlays for phase visibility.
+• 10 Languages Built In: Turkish, English, German, Spanish, French, Russian, Portuguese, Arabic (RTL), Hindi, and Simplified Chinese.
 
 TRY FREE FOR 30 DAYS
-Start with a full 30-day trial of every advanced chart and daily wellness metric. Core period & calendar tracking, Disguise Mode, and data exports remain free.
+Start with a full 30-day ad-free trial of every advanced chart and daily wellness tracker. Core period & calendar tracking, period history editing, Disguise Mode, and PDF/CSV/ICS exports remain free forever.
+
+WHO IS IT FOR?
+Anyone looking for a private, offline period tracker with passcode/fingerprint lock, an anonymous menstrual diary, a BBT & LH ovulation calculator, or an irregular period calendar without forced accounts or cloud sync.
 
 Medical & Contraception Disclaimer: Predictions and cycle insights are for informational and personal wellness tracking only. They do not constitute medical advice and must NOT be used to prevent or avoid pregnancy (not a contraceptive method). Consult a healthcare professional for medical concerns.
 ```
@@ -52,27 +55,30 @@ v1.1.3:
 ## `tr-TR` (Döngü ve Regl Takibi)
 
 - **Title (30/30):** `Döngü Takip: Regl & Yumurtlama`
-- **Short Description (71/80):** `Gizlilik odaklı, şifreli regl takvimi, yumurtlama ve semptom takipçisi.`
+- **Short Description (75/80):** `İnternetsiz, şifreli adet takvimi. Kılık değiştirme, PIN, PMS ve hesaplama.`
 
 ### Full Description
 ```text
-Döngü Takip; adet döngünüzü, doğurganlık pencerenizi, yumurtlama günlerinizi, PMS belirtilerinizi ve bazal vücut ısınızı (BBT) sade ve tamamen gizli bir arayüzle takip etmenizi sağlar.
+Döngü Takip; internetsiz ve anonim çalışan, AES-256 şifreli regl ve adet takvimi, yumurtlama hesaplama ve belirti günlüğüdür. Adet döngünüzü, doğurganlık pencerenizi, PMS belirtilerinizi, adet sancısı ve kramp kayıtlarınızı, gecikme durumunuzu ve bazal vücut ısınızı (BBT) sade ve tamamen gizli bir arayüzle takip edin.
 
-Neden en mahrem sağlık verileriniz bulut sunucularında tutulsun? Döngü Takip, tüm verilerinizi cihazınızda şifreli yerel depolamada saklar — hesap zorunluluğu ve üçüncü taraf takibi yoktur.
+Neden en mahrem sağlık verileriniz bulut sunucularında tutulsun? Döngü Takip %100 çevrimdışı çalışır ve tüm kayıtlarınızı yalnızca cihazınızda şifreli yerel depolamada saklar — hesapsız kullanım, sıfır zorunlu üyelik ve sıfır üçüncü taraf sağlık verisi takibi.
 
 ÖNE ÇIKAN ÖZELLİKLER
-• Akıllı Regl ve Yumurtlama Tahmini: Kayıtlı geçmişinize göre döngü süresini otomatik öğrenir; sonraki adet, doğurgan günler ve yumurtlama için net geri sayım sunar.
-• Anlaşılır Takvim ve Yıllık Görünüm: Regl günlerini, tahmini döngüleri, doğurganlık penceresini ve günlük notları tek ekranda görün.
-• Kapsamlı Günlük Kayıt: Akış yoğunluğu, 25+ fiziksel ve duygusal semptom, ruh hali, BBT ateşi, LH ovülasyon testi, su tüketimi, uyku ve ilaç hatırlatıcıları.
-• 4 Farklı Takip Modu: Regl Takibi, Hamile Kalmaya Çalışma (LH + doğurganlık skoru), Doğum Kontrol Hapı ve Gebelik Modu.
-• Ücretsiz Kılık Değiştirme Modu: Uygulama adını ve simgesini gizli Not Defteri'ne dönüştürün; PIN ve biyometrik kilitle tam gizlilik sağlayın.
+• Akıllı Adet Hesaplama ve Yumurtlama Tahmini: Kayıtlı geçmişinize göre döngü süresini otomatik öğrenir; sonraki adet tarihi, regl gecikmesi farkındalığı, doğurgan günler ve ovülasyon için net geri sayım sunar.
+• Anlaşılır Adet Takvimi ve Yıllık Görünüm: Regl günlerini, tahmini döngüleri, doğurganlık penceresini, 12 aylık yıllık halkayı ve günlük notları tek ekranda görün.
+• Kapsamlı Günlük Kayıt: Akış yoğunluğu, adet sancısı, kramp, baş ağrısı dahil 25+ fiziksel ve duygusal semptom, ruh hali, BBT ateşi, LH ovülasyon testi, su tüketimi, uyku ve ilaç hatırlatıcıları.
+• 4 Farklı Takip Modu: Regl Takibi, Hamile Kalmaya Çalışma (LH + doğurganlık skoru), Doğum Kontrol Hapı (21+7) ve Gebelik Modu.
+• Ücretsiz Kılık Değiştirme Modu ve Şifreli Kilit: Uygulama adını ve simgesini gerçekten çalışan gizli bir Not Defteri'ne dönüştürün; tuzlu PBKDF2 PIN şifresi, parmak izi ve biyometrik kilitle tam gizlilik sağlayın. Gizli modda bildirimler de nötr görünür ve ekran görüntüsü engellenir.
 • Ücretsiz PDF, CSV, ICS ve Şifreli Yedek: Doktorunuzla paylaşabileceğiniz PDF özetleri, CSV tabloları, ICS takvim dosyaları ve parolalı şifreli yedekleri hiçbir kısıtlama olmadan dışa aktarın.
 • Health Connect ve Hızlı Erişim: İsteğe bağlı çift yönlü Android Health Connect eşitlemesi (yalnız siz istediğinizde okuma/yazma), bildirimden tek dokunuşla kayıt, uygulama kısayolları ve sistem/karanlık tema.
 • Ana Ekran Widget'ları ve Renk Körü Dostu Desenler: Uygulamayı açmadan iki farklı boyutta widget ile durumunuzu görün.
-• 10 Dil Desteği: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça, Portekizce, Arapça, Hintçe ve Çince.
+• 10 Dil Desteği: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça, Portekizce, Arapça (RTL), Hintçe ve Çince.
 
-30 GÜN ÜCRETSİZ DENEME
-Tüm gelişmiş grafik ve analizleri 30 gün ücretsiz deneyin. Temel regl ve takvim takibi, Kılık Değiştirme Modu ve veri dışa aktarma her zaman ücretsizdir.
+30 GÜN ÜCRETSİZ VE REKLAMSIZ DENEME
+Tüm gelişmiş grafik ve analizleri 30 gün boyunca ücretsiz ve reklamsız deneyin. Temel regl ve adet takvimi takibi, geçmiş kayıt düzenleme, Kılık Değiştirme Modu ve PDF/CSV/ICS veri dışa aktarma her zaman ücretsizdir.
+
+KİMLER İÇİN İDEAL?
+Hesapsız ve internetsiz regl takip uygulaması, parmak izi veya PIN şifreli gizli adet günlüğü, BBT/LH destekli yumurtlama hesaplama aracı ya da düzensiz döngü ve gecikme takibi arayan herkes için.
 
 Tıbbi Uyarı ve Doğum Kontrolü Uyarısı: Uygulamadaki tahminler ve içerikler yalnızca kişisel takip ve bilgilendirme amaçlıdır. Tıbbi tavsiye yerine geçmez ve KESİNLİKLE doğum kontrol yöntemi (gebelikten korunma) olarak kullanılmamalıdır. Sağlık sorunlarınız için hekiminize danışın.
 ```
@@ -105,9 +111,13 @@ HAUPTFUNKTIONEN
 • BBT, LH-Tests & Wohlfühl-Tagebuch: Erfasse Blutungsstärke, über 25 Symptome, Stimmung, Temperaturkurve, Schlaf, Wasseraufnahme und Medikamente.
 • 4 Tracking-Modi: Periodenverfolgung, Kinderwunsch (TTC mit LH/Fruchtbarkeitswert), Pillen-Erinnerung und Schwangerschaftsmodus.
 • Kostenloser Tarnmodus: Tarne App-Symbol und Startbildschirm als harmlose Notizen-App; geschützt durch PIN und Biometrie.
-• Kostenlose Exporte: Exportiere Arztberichte als PDF, Tabellen als CSV oder Kalenderdateien als ICS jederzeit ohne Paywall.
-• Startbildschirm-Widget & Muster für Barrierefreiheit.
-• 10 Sprachen: Deutsch, Englisch, Türkisch, Spanisch, Französisch, Russisch, Portugiesisch, Arabisch, Hindi und Chinesisch.
+• Kostenlose Exporte & Backups: Exportiere Arztberichte als PDF, Tabellen als CSV, Kalenderdateien als ICS oder passwortgeschützte Backups jederzeit ohne Paywall.
+• Health Connect & Schnellzugriff: Optionale Zwei-Wege-Synchronisierung mit Android Health Connect (nur auf Wunsch), Ein-Tap-Benachrichtigungen, App-Shortcuts und Dunkelmodus.
+• Startbildschirm-Widgets & Muster für Barrierefreiheit (100 % offline & anonym, ideal auch bei unregelmäßigem Zyklus).
+• 10 Sprachen: Deutsch, Englisch, Türkisch, Spanisch, Französisch, Russisch, Portugiesisch, Arabisch (RTL), Hindi und Chinesisch.
+
+30 TAGE KOSTENLOS TESTEN
+Teste alle erweiterten Diagramme und täglichen Tracker 30 Tage lang kostenlos und werbefrei. Basis-Periodenkalender, Verlaufsbearbeitung, Tarnmodus und PDF/CSV/ICS-Export bleiben dauerhaft kostenlos.
 
 Hinweis zu Medizin & Verhütung: Prognosen und Zyklusdaten dienen ausschließlich der persönlichen Information. Sie ersetzen keine ärztliche Beratung und dürfen NICHT zur Empfängnisverhütung verwendet werden.
 ```
@@ -140,9 +150,13 @@ FUNCIONES PRINCIPALES
 • Diario Completo de Salud: Intensidad de flujo, más de 25 síntomas, estado de ánimo, BBT, tests de ovulación LH, sueño, agua y medicación.
 • 4 Modos de Seguimiento: Ciclo menstrual, Búsqueda de embarazo (TTC), Recordatorio de píldora y Embarazo.
 • Modo Disfraz Gratuito: Camufla el icono y abre una pantalla de Notas discretas, protegida por PIN y desbloqueo biométrico.
-• Exportación Gratuita: Genera informes PDF para tu ginecólogo, copias CSV y eventos ICS sin coste adicional.
-• Widget de inicio y patrones accesibles para daltonismo.
-• 10 idiomas integrados.
+• Exportación Gratuita y Copias Cifradas: Genera informes PDF para tu ginecólogo, copias CSV, eventos ICS y respaldos con contraseña sin coste adicional.
+• Health Connect y Acceso Rápido: Sincronización bidireccional opcional con Android Health Connect (solo cuando tú lo decidas), acciones en notificaciones y modo oscuro.
+• Widgets de inicio, 100 % offline y anónimo (ideal para ciclos irregulares) y patrones accesibles para daltonismo.
+• 10 idiomas integrados (incl. árabe RTL).
+
+PRUEBA GRATIS 30 DÍAS
+Prueba todos los gráficos avanzados y registros diarios durante 30 días gratis y sin anuncios. El calendario básico, la edición del historial, el Modo Disfraz y la exportación PDF/CSV/ICS son gratis para siempre.
 
 Aviso médico y anticonceptivo: Las predicciones son solo informativas y para bienestar personal. No constituyen consejo médico y NO deben utilizarse como método anticonceptivo para evitar el embarazo.
 ```
@@ -175,9 +189,13 @@ FONCTIONNALITÉS CLÉS
 • Suivi complet : flux, plus de 25 symptômes, humeur, courbe BBT, tests LH, sommeil, eau et médicaments.
 • 4 modes dédiés : Règles, Projet bébé (TTC), Pilule contraceptive et Grossesse.
 • Mode Déguisement gratuit : changez l'icône en application Notes et protégez l'accès par PIN ou empreinte.
-• Exports gratuits : rapports PDF pour votre médecin, fichiers CSV et calendrier ICS sans abonnement.
-• Widget d'accueil et motifs accessibles.
-• 10 langues incluses.
+• Exports gratuits et sauvegardes chiffrées : rapports PDF pour votre médecin, fichiers CSV, calendrier ICS et sauvegardes par mot de passe sans abonnement.
+• Health Connect et accès rapide : synchronisation bidirectionnelle optionnelle avec Android Health Connect, actions directes dans les notifications et mode sombre.
+• Widgets d'accueil, 100 % hors ligne et anonyme (idéal aussi pour cycles irréguliers) et motifs accessibles.
+• 10 langues incluses (dont l'arabe RTL).
+
+ESSAI GRATUIT DE 30 JOURS
+Profitez de 30 jours d'essai gratuit et sans publicité pour tous les graphiques et suivis avancés. Le calendrier de base, le Mode Déguisement et les exports PDF/CSV/ICS restent gratuits.
 
 Avertissement médical : Ces prédictions sont fournies à titre purement informatif. Elles ne remplacent pas un avis médical et NE doivent PAS être utilisées comme méthode de contraception.
 ```
@@ -210,8 +228,12 @@ v1.1.3 :
 • Подробный дневник: интенсивность выделений, 25+ симптомов, настроение, график БТ, тесты ЛГ, сон, вода и лекарства.
 • 4 режима: Отслеживание цикла, Планирование беременности (ТТС), Приём таблеток и Беременность.
 • Бесплатный режим маскировки: смените значок на Заметки и защитите вход ПИН-кодом или биометрией.
-• Бесплатный экспорт отчётов PDF для врача, таблиц CSV и календаря ICS.
-• Виджет главного экрана и поддержка 10 языков.
+• Бесплатный экспорт и резервные копии: отчёты PDF для врача, таблицы CSV, календарь ICS и зашифрованные резервные копии с паролем.
+• Health Connect и удобство: дополнительная синхронизация с Android Health Connect, быстрые действия в уведомлениях, тёмная тема и работа офлайн без интернета (анонимно, без аккаунта).
+• Виджеты главного экрана, узоры для дальтоников и поддержка 10 языков.
+
+30 ДНЕЙ БЕСПЛАТНО
+Попробуйте все расширенные графики и трекеры 30 дней бесплатно и без рекламы. Базовый календарь месячных, режим маскировки и экспорт PDF/CSV/ICS остаются бесплатными навсегда.
 
 Медицинское предупреждение: Прогнозы носят исключительно информационный характер, не заменяют консультацию врача и НЕ должны использоваться в качестве метода контрацепции.
 ```
@@ -244,9 +266,13 @@ PRINCIPAIS RECURSOS
 • Diário Completo: Intensidade do fluxo, mais de 25 sintomas, humor, gráfico de BBT, testes de LH, sono, água e medicamentos.
 • 4 Modos Dedicados: Menstruação, Tentante (TTC), Lembrete de Pílula e Gravidez.
 • Modo Disfarce Gratuito: Mude o ícone para Notas e proteja o acesso com PIN ou biometria.
-• Exportação Gratuita: Gere relatórios em PDF para consultas médicas, planilhas CSV e arquivos ICS sem bloqueios.
-• Widget para tela inicial e padrões acessíveis para daltonismo.
-• 10 idiomas integrados.
+• Exportação Gratuita e Backups Criptografados: Gere relatórios em PDF para consultas médicas, planilhas CSV, arquivos ICS e backups com senha sem bloqueios.
+• Health Connect e Acesso Rápido: Sincronização opcional com Android Health Connect, ações rápidas nas notificações, tema escuro e uso 100% offline e anônimo (ideal para ciclos irregulares).
+• Widgets para tela inicial e padrões acessíveis para daltonismo.
+• 10 idiomas integrados (incluindo árabe RTL).
+
+TESTE GRÁTIS POR 30 DIAS
+Experimente todos os gráficos avançados e registros diários por 30 dias grátis e sem anúncios. O calendário básico, o Modo Disfarce e a exportação PDF/CSV/ICS continuam gratuitos para sempre.
 
 Aviso médico e anticoncepcional: As previsões são apenas informativas e para bem-estar pessoal. Não substituem orientação médica e NÃO devem ser usadas como método contraceptivo.
 ```
@@ -265,7 +291,7 @@ v1.1.3:
 ## `ar` (متابعة الدورة الشهرية)
 
 - **Title (28/30):** `تتبع الدورة الشهرية والتبويض`
-- **Short Description (60/80):** `تقويم دورة وتبويض خاص 100%، مشفر بدون إنترنت ومع وضع التخفي.`
+- **Short Description (74/80):** `تقويم دورة وتبويض سري ومشفر بدون إنترنت. وضع التخفي، PIN، حساب الحمل وBBT.`
 
 ### Full Description
 ```text
@@ -279,8 +305,12 @@ v1.1.3:
 • سجل يومي شامل: غزارة التدفق، أكثر من 25 عرضاً، المزاج، منحنى الحرارة BBT، اختبارات الإباضة LH، النوم، الماء والأدوية.
 • 4 أوضاع متخصصة: متابعة الدورة، التخطيط للحمل (TTC)، تذكير حبوب منع الحمل، ووضع الحمل.
 • وضع التخفي المجاني: تمويه أيقونة التطبيق وواجهته كمفكرة ملاحظات مع قفل PIN وبصمة.
-• تصدير مجاني لتقارير PDF للأطباء وملفات CSV وICS بدون قيود.
-• واجهة عربية متكاملة + 9 لغات عالمية أخرى.
+• تصدير مجاني ونسخ احتياطي مشفر: تقارير PDF للأطباء وملفات CSV وICS ونسخ احتياطية بكلمة مرور بدون قيود.
+• Health Connect والوصول السريع: مزامنة اختيارية مع Android Health Connect، إشعارات سرية، الوضع الداكن، وتعمل بدون إنترنت أو تسجيل حساب.
+• ودجات للشاشة الرئيسية، أنماط صديقة لعمى الألوان، وواجهة عربية RTL متكاملة + 9 لغات عالمية أخرى.
+
+تجربة مجانية لمدة 30 يوماً
+جرّبي جميع الرسوم البيانية المتقدمة والسجلات اليومية مجاناً وبدون إعلانات لمدة 30 يوماً. يظل التقويم الأساسي ووضع التخفي وتصدير PDF/CSV/ICS مجانياً دائماً.
 
 تنبيه طبي ومنع الحمل: التوقعات والمعلومات في التطبيق مخصصة للمتابعة الشخصية فقط، ولا تُعد استشارة طبية، ويجب عدم استخدامها إطلاقاً كوسيلة لمنع الحمل.
 ```
