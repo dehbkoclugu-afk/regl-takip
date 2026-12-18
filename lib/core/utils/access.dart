@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../providers/providers.dart';
 import '../../services/ad_service.dart';
+import '../../services/review_service.dart';
 
 bool shouldShowTrialEndNotice({
   required AccessLevel access,
@@ -49,6 +50,7 @@ bool ensureTrackingWriteAccess(
 void notifyTrackingRecordSaved() {
   unawaited(UsageMetrics.record(UsageEvent.trackingAction));
   AdService.notifyRecordSaved();
+  unawaited(ReviewService.recordPositiveActionAndMaybePrompt());
 }
 
 bool shouldNotifyTrackingRecord(SnackBarClosedReason reason) =>
