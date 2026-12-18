@@ -57,12 +57,20 @@ jobs:
       # key.properties CI'da yok. build.gradle.kts release derlemesini imza
       # anahtarı olmadan reddediyor; bu iş yalnız elden kurulum APK'sı ürettiği
       # için debug imzasına açıkça izin verir (Play'e yüklenemez).
-      - name: Build APK
+      - name: Build APK & AAB
         env:
           ALLOW_DEBUG_SIGNED_RELEASE: 'true'
           PURCHASE_VERIFY_URL: ${{ secrets.PURCHASE_VERIFY_URL }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
-        run: flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
+        run: |
+          flutter build apk --release --split-per-abi --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
+          flutter build appbundle --release --dart-define=PURCHASE_VERIFY_URL="$PURCHASE_VERIFY_URL" --dart-define=SENTRY_DSN="$SENTRY_DSN"
+
+      - name: Upload AAB artifact (debug-signed; re-sign locally with upload key before Play)
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release-aab
+          path: build/app/outputs/bundle/release/app-release.aab
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
